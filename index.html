@@ -2215,7 +2215,7 @@
       color: rgba(245, 241, 234, 0.78);
     }
     .t-pdp__stars {
-      color: #C8102E;
+      color: #F59E0B;
       text-shadow: none;
     }
     .t-pdp__blurb {
@@ -2459,7 +2459,7 @@
     }
     .t-rev-score__stars,
     .t-rev-card__stars {
-      color: #C8102E;
+      color: #F59E0B;
     }
     .t-rev-score__count,
     .t-rev-card__date,
@@ -2925,6 +2925,605 @@
       min-width: 36px;
       text-align: center;
     }
+
+    /* Our Experts Carousel Section */
+    .t-experts {
+      background-color: #0F0F0F;
+      color: #F5F1EA;
+      padding: 56px 20px;
+      border-bottom: 1px solid rgba(245, 241, 234, 0.1);
+    }
+
+    /* Hide the duplicate Our Experts section */
+    .t-experts + .t-experts {
+      display: none;
+    }
+    .t-experts__head {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .t-experts__head h2 {
+      margin: 0 0 10px;
+      font-size: clamp(26px, 3.4vw, 36px);
+      font-weight: 800;
+      color: #F5F1EA;
+    }
+    .t-experts__bar {
+      width: 64px;
+      height: 3.5px;
+      margin: 0 auto;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #C8102E 0%, #F5F1EA 100%);
+    }
+    .t-experts__stage {
+      position: relative;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .t-experts__track {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .t-experts__card {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      aspect-ratio: 3 / 3.5;
+      background: #1A1A1A;
+      border: 1px solid rgba(245, 241, 234, 0.16);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
+    }
+    .t-experts__card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+    .t-experts__overlay {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 46px 18px 18px;
+      background: linear-gradient(to top, rgba(15, 15, 15, 0.96) 0%, rgba(200, 16, 46, 0.55) 55%, transparent 100%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      color: #F5F1EA;
+    }
+    .t-experts__info {
+      border-left: 3.5px solid #C8102E;
+      padding-left: 10px;
+    }
+    .t-experts__info h3 {
+      margin: 0 0 2px;
+      font-size: 19px;
+      font-weight: 800;
+      line-height: 1.2;
+      color: #F5F1EA;
+    }
+    .t-experts__info span {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: rgba(245, 241, 234, 0.88);
+    }
+    .t-experts__cert {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #F5F1EA;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .t-experts__cert svg {
+      width: 16px;
+      height: 16px;
+      color: #F5F1EA;
+    }
+    .t-experts__nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 3;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid rgba(15, 15, 15, 0.14);
+      background: #F5F1EA;
+      color: #0F0F0F;
+      font-size: 20px;
+      font-weight: 800;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+      transition: background 0.15s, color 0.15s;
+    }
+    .t-experts__nav:hover {
+      background: #C8102E;
+      color: #F5F1EA;
+    }
+    .t-experts__nav--prev {
+      left: 10px;
+    }
+    .t-experts__nav--next {
+      right: 10px;
+    }
+    @media (max-width: 900px) {
+      .t-experts {
+        padding: 40px 16px;
+      }
+      .t-experts__track {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+        gap: 16px;
+      }
+      .t-experts__track::-webkit-scrollbar {
+        display: none;
+      }
+      .t-experts__card {
+        flex: 0 0 78%;
+        scroll-snap-align: start;
+      }
+      .t-experts__nav {
+        display: inline-flex;
+      }
+    }
+
+    /* Visual Comparison Card (Mirgi Mukti v/s Others) */
+    .t-vs {
+      background: #F5F1EA;
+      color: #0F0F0F;
+      border-radius: 22px;
+      padding: 32px 26px;
+      border: 1.5px solid rgba(200, 16, 46, 0.25);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.48);
+      display: grid;
+      grid-template-columns: 160px 1fr auto 1fr 160px;
+      gap: 20px;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .t-vs__media {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .t-vs__media img {
+      width: 100%;
+      max-width: 155px;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 14px;
+      box-shadow: 0 10px 26px rgba(15, 15, 15, 0.16);
+      border: 1.5px solid rgba(15, 15, 15, 0.1);
+    }
+    .t-vs__col-head {
+      margin: 0 0 16px;
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.25;
+      color: #0F0F0F;
+    }
+    .t-vs__col-head span {
+      display: block;
+      color: #C8102E;
+      font-size: 25px;
+      font-weight: 900;
+    }
+    .t-vs__list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+    .t-vs__list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #1A1A1A;
+      line-height: 1.35;
+    }
+    .t-vs__ico {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12.5px;
+      font-weight: 900;
+      flex-shrink: 0;
+      color: #F5F1EA;
+    }
+    .t-vs__ico--yes {
+      background: #1B873F;
+      box-shadow: 0 2px 6px rgba(27, 135, 63, 0.28);
+    }
+    .t-vs__ico--no {
+      background: #C8102E;
+      box-shadow: 0 2px 6px rgba(200, 16, 46, 0.28);
+    }
+    .t-vs__center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      align-self: stretch;
+      padding: 4px 0;
+    }
+    .t-vs__badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #C8102E;
+      color: #F5F1EA;
+      font-size: 16px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 16px rgba(200, 16, 46, 0.3);
+      flex-shrink: 0;
+    }
+    .t-vs__line {
+      width: 2px;
+      flex: 1;
+      min-height: 140px;
+      margin-top: 10px;
+      background: rgba(200, 16, 46, 0.35);
+      border-radius: 999px;
+    }
+    .t-vs__warn {
+      position: absolute;
+      top: 12px;
+      right: 14px;
+      width: 46px;
+      height: 46px;
+    }
+    .t-vs__others-art {
+      width: 145px;
+      height: auto;
+    }
+    @media (max-width: 960px) {
+      .t-vs {
+        grid-template-columns: 1fr auto 1fr;
+        padding: 24px 18px;
+      }
+      .t-vs__media {
+        display: none;
+      }
+    }
+    @media (max-width: 640px) {
+      .t-vs {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 22px 16px;
+      }
+      .t-vs__center {
+        flex-direction: row;
+        gap: 12px;
+        padding: 0;
+      }
+      .t-vs__line {
+        width: auto;
+        height: 2px;
+        min-height: 0;
+        margin-top: 0;
+        flex: 1;
+      }
+      .t-vs__warn {
+        display: none;
+      }
+    }
+
+    /* Our Experts Carousel Section */
+    .t-experts {
+      background-color: #0F0F0F;
+      color: #F5F1EA;
+      padding: 56px 20px;
+      border-bottom: 1px solid rgba(245, 241, 234, 0.1);
+    }
+    .t-experts__head {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .t-experts__head h2 {
+      margin: 0 0 10px;
+      font-size: clamp(26px, 3.4vw, 36px);
+      font-weight: 800;
+      color: #F5F1EA;
+    }
+    .t-experts__bar {
+      width: 64px;
+      height: 3.5px;
+      margin: 0 auto;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #C8102E 0%, #F5F1EA 100%);
+    }
+    .t-experts__stage {
+      position: relative;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .t-experts__track {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .t-experts__card {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      aspect-ratio: 3 / 3.5;
+      background: #1A1A1A;
+      border: 1px solid rgba(245, 241, 234, 0.16);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
+    }
+    .t-experts__card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+    .t-experts__overlay {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 46px 18px 18px;
+      background: linear-gradient(to top, rgba(15, 15, 15, 0.96) 0%, rgba(200, 16, 46, 0.55) 55%, transparent 100%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      color: #F5F1EA;
+    }
+    .t-experts__info {
+      border-left: 3.5px solid #C8102E;
+      padding-left: 10px;
+    }
+    .t-experts__info h3 {
+      margin: 0 0 2px;
+      font-size: 19px;
+      font-weight: 800;
+      line-height: 1.2;
+      color: #F5F1EA;
+    }
+    .t-experts__info span {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: rgba(245, 241, 234, 0.88);
+    }
+    .t-experts__cert {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #F5F1EA;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .t-experts__cert svg {
+      width: 16px;
+      height: 16px;
+      color: #F5F1EA;
+    }
+    .t-experts__nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 3;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid rgba(15, 15, 15, 0.14);
+      background: #F5F1EA;
+      color: #0F0F0F;
+      font-size: 20px;
+      font-weight: 800;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+      transition: background 0.15s, color 0.15s;
+    }
+    .t-experts__nav:hover {
+      background: #C8102E;
+      color: #F5F1EA;
+    }
+    .t-experts__nav--prev {
+      left: 10px;
+    }
+    .t-experts__nav--next {
+      right: 10px;
+    }
+    @media (max-width: 900px) {
+      .t-experts {
+        padding: 40px 16px;
+      }
+      .t-experts__track {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+        gap: 16px;
+      }
+      .t-experts__track::-webkit-scrollbar {
+        display: none;
+      }
+      .t-experts__card {
+        flex: 0 0 78%;
+        scroll-snap-align: start;
+      }
+      .t-experts__nav {
+        display: inline-flex;
+      }
+    }
+
+    /* Visual Comparison Card (Mirgi Mukti v/s Others) */
+    .t-vs {
+      background: #F5F1EA;
+      color: #0F0F0F;
+      border-radius: 22px;
+      padding: 32px 26px;
+      border: 1.5px solid rgba(200, 16, 46, 0.25);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.48);
+      display: grid;
+      grid-template-columns: 160px 1fr auto 1fr 160px;
+      gap: 20px;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .t-vs__media {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .t-vs__media img {
+      width: 100%;
+      max-width: 155px;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 14px;
+      box-shadow: 0 10px 26px rgba(15, 15, 15, 0.16);
+      border: 1.5px solid rgba(15, 15, 15, 0.1);
+    }
+    .t-vs__col-head {
+      margin: 0 0 16px;
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.25;
+      color: #0F0F0F;
+    }
+    .t-vs__col-head span {
+      display: block;
+      color: #C8102E;
+      font-size: 25px;
+      font-weight: 900;
+    }
+    .t-vs__list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+    .t-vs__list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #1A1A1A;
+      line-height: 1.35;
+    }
+    .t-vs__ico {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12.5px;
+      font-weight: 900;
+      flex-shrink: 0;
+      color: #F5F1EA;
+    }
+    .t-vs__ico--yes {
+      background: #1B873F;
+      box-shadow: 0 2px 6px rgba(27, 135, 63, 0.28);
+    }
+    .t-vs__ico--no {
+      background: #C8102E;
+      box-shadow: 0 2px 6px rgba(200, 16, 46, 0.28);
+    }
+    .t-vs__center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      align-self: stretch;
+      padding: 4px 0;
+    }
+    .t-vs__badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #C8102E;
+      color: #F5F1EA;
+      font-size: 16px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 16px rgba(200, 16, 46, 0.3);
+      flex-shrink: 0;
+    }
+    .t-vs__line {
+      width: 2px;
+      flex: 1;
+      min-height: 140px;
+      margin-top: 10px;
+      background: rgba(200, 16, 46, 0.35);
+      border-radius: 999px;
+    }
+    .t-vs__warn {
+      position: absolute;
+      top: 12px;
+      right: 14px;
+      width: 46px;
+      height: 46px;
+    }
+    .t-vs__others-art {
+      width: 145px;
+      height: auto;
+    }
+    @media (max-width: 960px) {
+      .t-vs {
+        grid-template-columns: 1fr auto 1fr;
+        padding: 24px 18px;
+      }
+      .t-vs__media {
+        display: none;
+      }
+    }
+    @media (max-width: 640px) {
+      .t-vs {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 22px 16px;
+      }
+      .t-vs__center {
+        flex-direction: row;
+        gap: 12px;
+        padding: 0;
+      }
+      .t-vs__line {
+        width: auto;
+        height: 2px;
+        min-height: 0;
+        margin-top: 0;
+        flex: 1;
+      }
+      .t-vs__warn {
+        display: none;
+      }
+    }
   </style>
 </head>
 <body>
@@ -3358,21 +3957,147 @@
       </div>
     </section>
 
-    <!-- Doctor / Expert Section -->
-    <section class="t-doc" id="expert">
-      <div class="t-doc__grid">
-        <div class="t-doc__text">
-          <span class="t-eyebrow">Our Expert • डॉक्टर की सलाह</span>
-          <h2>डॉक्टर Mirgi Mukti के बारे में क्या कहते हैं?</h2>
-          <p>
-            Mirgi Mukti Capsule का नियमित सेवन दिमाग और तंत्रिका तंत्र को प्राकृतिक support देने में मदद करता है। इसमें
-            मौजूद Brahmi, Shankhpushpi, Vacha, Jatamansi और Ashwagandha जैसी 5 पारंपरिक जड़ी-बूटियां नसों को शांत
-            रखने, तनाव कम करने और मानसिक संतुलन बनाए रखने में सहायक हैं। सही दिनचर्या और नियमित सेवन के साथ बेहतर
-            परिणाम पाने में मदद मिल सकती है।
-          </p>
+    <!-- Our Experts Section -->
+    <section class="t-experts" id="experts">
+      <div class="t-experts__head">
+        <h2>Our Experts</h2>
+        <div class="t-experts__bar" aria-hidden="true"></div>
+      </div>
+
+      <div class="t-experts__stage">
+        <button type="button" class="t-experts__nav t-experts__nav--prev" data-exp-prev aria-label="पिछला डॉक्टर">&#8249;</button>
+        <button type="button" class="t-experts__nav t-experts__nav--next" data-exp-next aria-label="अगला डॉक्टर">&#8250;</button>
+
+        <div class="t-experts__track" data-exp-track>
+          <article class="t-experts__card">
+            <img src="images/doctor.avif" alt="Dr. Suhail Siddiqui" loading="lazy">
+            <div class="t-experts__overlay">
+              <div class="t-experts__info">
+                <h3>Dr. Suhail Siddiqui</h3>
+                <span>BAMS</span>
+              </div>
+              <div class="t-experts__cert">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+                Certified
+              </div>
+            </div>
+          </article>
+
+          <article class="t-experts__card">
+            <img src="images/rithambaradoctor-.avif" alt="Dr. Rithambara" loading="lazy">
+            <div class="t-experts__overlay">
+              <div class="t-experts__info">
+                <h3>Dr. Rithambara</h3>
+                <span>BAMS</span>
+              </div>
+              <div class="t-experts__cert">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+                Certified
+              </div>
+            </div>
+          </article>
+
+          <article class="t-experts__card">
+            <img src="images/abhilasha-doctor-.avif" alt="Dr. Abhilasha" loading="lazy">
+            <div class="t-experts__overlay">
+              <div class="t-experts__info">
+                <h3>Dr. Abhilasha</h3>
+                <span>BAMS</span>
+              </div>
+              <div class="t-experts__cert">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+                Certified
+              </div>
+            </div>
+          </article>
         </div>
-        <div class="t-doc__frame">
-          <img src="images/doc.avif" alt="डॉक्टर की सलाह - Mirgi Mukti" loading="lazy">
+      </div>
+
+      <div style="max-width: 920px; margin: 30px auto 0; text-align: center; background: #F5F1EA; color: #0F0F0F; padding: 24px 26px; border-radius: 18px; border: 1.5px solid rgba(200, 16, 46, 0.28); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);">
+        <h3 style="margin: 0 0 10px; font-size: clamp(20px, 2.8vw, 26px); font-weight: 800; color: #C8102E;">डॉक्टर Mirgi Mukti के बारे में क्या कहते हैं?</h3>
+        <p style="margin: 0; font-size: 15.5px; line-height: 1.75; color: #1F1D1A;">
+          Mirgi Mukti Capsule का नियमित सेवन दिमाग और तंत्रिका तंत्र को प्राकृतिक support देने में मदद करता है। इसमें मौजूद Brahmi, Shankhpushpi, Vacha, Jatamansi और Ashwagandha जैसी 5 पारंपरिक जड़ी-बूटियां नसों को शांत रखने, तनाव कम करने और मानसिक संतुलन बनाए रखने में सहायक हैं। सही दिनचर्या और नियमित सेवन के साथ बेहतर परिणाम पाने में मदद मिल सकती है।
+        </p>
+      </div>
+    </section>
+
+    <!-- Our Experts Section -->
+    <section class="t-experts" id="experts">
+      <div class="t-experts__head">
+        <h2>Our Experts</h2>
+        <div class="t-experts__bar" aria-hidden="true"></div>
+      </div>
+
+      <div class="t-experts__stage">
+        <button type="button" class="t-experts__nav t-experts__nav--prev" data-exp-prev aria-label="पिछला डॉक्टर">&#8249;</button>
+        <button type="button" class="t-experts__nav t-experts__nav--next" data-exp-next aria-label="अगला डॉक्टर">&#8250;</button>
+
+        <div class="t-experts__track" data-exp-track>
+          <article class="t-experts__card">
+            <img src="images/doctor.avif" alt="Dr. Suhail Siddiqui" loading="lazy">
+            <div class="t-experts__overlay">
+              <div class="t-experts__info">
+                <h3>Dr. Suhail Siddiqui</h3>
+                <span>BAMS</span>
+              </div>
+              <div class="t-experts__cert">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+                Certified
+              </div>
+            </div>
+          </article>
+
+          <article class="t-experts__card">
+            <img src="images/rithambaradoctor-.avif" alt="Dr. Rithambara" loading="lazy">
+            <div class="t-experts__overlay">
+              <div class="t-experts__info">
+                <h3>Dr. Rithambara</h3>
+                <span>BAMS</span>
+              </div>
+              <div class="t-experts__cert">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+                Certified
+              </div>
+            </div>
+          </article>
+
+          <article class="t-experts__card">
+            <img src="images/abhilasha-doctor-.avif" alt="Dr. Abhilasha" loading="lazy">
+            <div class="t-experts__overlay">
+              <div class="t-experts__info">
+                <h3>Dr. Abhilasha</h3>
+                <span>BAMS</span>
+              </div>
+              <div class="t-experts__cert">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+                Certified
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -3381,31 +4106,56 @@
     <section class="t-sec t-compare">
       <div class="t-wrap">
         <h2 class="t-h2">जानिए Mirgi Mukti की खास बातें</h2>
-        <div class="t-compare__table" role="table">
-          <div class="t-compare__row t-compare__row--head" role="row">
-            <span role="columnheader">Health Aspect</span>
-            <span role="columnheader" class="t-compare__us">Mirgi Mukti</span>
-            <span role="columnheader" class="t-compare__them">Other Products</span>
+        <div class="t-vs" role="region" aria-label="Mirgi Mukti बनाम अन्य उत्पाद">
+          <!-- Left Product Image -->
+          <div class="t-vs__media">
+            <img src="images/mirgi-mukti-bottle.avif" alt="Mirgi Mukti Ayurvedic Capsule" loading="lazy">
           </div>
-          <div class="t-compare__row" role="row">
-            <span role="cell">दिमाग और नसों की मजबूती</span>
-            <span role="cell" class="t-compare__us" style="display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:700;"><i aria-label="हाँ">✓</i> Yes</span>
-            <span role="cell" class="t-compare__them">No</span>
+
+          <!-- Mirgi Mukti Column -->
+          <div>
+            <h3 class="t-vs__col-head"><span>Mirgi Mukti</span>Ayurvedic Capsule</h3>
+            <ul class="t-vs__list">
+              <li><span class="t-vs__ico t-vs__ico--yes" aria-hidden="true">✓</span>5 शुद्ध पारंपरिक जड़ी-बूटियां</li>
+              <li><span class="t-vs__ico t-vs__ico--yes" aria-hidden="true">✓</span>दिमाग और नसों की मजबूती</li>
+              <li><span class="t-vs__ico t-vs__ico--yes" aria-hidden="true">✓</span>तनाव, डर और घबराहट में राहत</li>
+              <li><span class="t-vs__ico t-vs__ico--yes" aria-hidden="true">✓</span>गहरी नींद और मानसिक शांति</li>
+              <li><span class="t-vs__ico t-vs__ico--yes" aria-hidden="true">✓</span>बिना किसी हानिकारक केमिकल के</li>
+            </ul>
           </div>
-          <div class="t-compare__row" role="row">
-            <span role="cell">तनाव, डर और घबराहट में राहत</span>
-            <span role="cell" class="t-compare__us" style="display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:700;"><i aria-label="हाँ">✓</i> Yes</span>
-            <span role="cell" class="t-compare__them">No</span>
+
+          <!-- Center v/s Divider -->
+          <div class="t-vs__center" aria-hidden="true">
+            <span class="t-vs__badge">v/s</span>
+            <span class="t-vs__line"></span>
           </div>
-          <div class="t-compare__row" role="row">
-            <span role="cell">5 शुद्ध पारंपरिक जड़ी-बूटियां</span>
-            <span role="cell" class="t-compare__us" style="display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:700;"><i aria-label="हाँ">✓</i> Yes</span>
-            <span role="cell" class="t-compare__them">No</span>
+
+          <!-- Others Column -->
+          <div>
+            <h3 class="t-vs__col-head">Others</h3>
+            <ul class="t-vs__list">
+              <li><span class="t-vs__ico t-vs__ico--no" aria-hidden="true">✕</span>सामान्य और अधूरा फॉर्मूला</li>
+              <li><span class="t-vs__ico t-vs__ico--no" aria-hidden="true">✕</span>सिर्फ अस्थायी आराम</li>
+              <li><span class="t-vs__ico t-vs__ico--no" aria-hidden="true">✕</span>नसों की जड़ पर असर नहीं</li>
+              <li><span class="t-vs__ico t-vs__ico--no" aria-hidden="true">✕</span>नींद व सुस्ती की समस्या</li>
+              <li><span class="t-vs__ico t-vs__ico--no" aria-hidden="true">✕</span>केमिकल व साइड इफेक्ट्स का डर</li>
+            </ul>
           </div>
-          <div class="t-compare__row" role="row">
-            <span role="cell">मन की शांति और रोज़ की सेहत</span>
-            <span role="cell" class="t-compare__us" style="display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:700;"><i aria-label="हाँ">✓</i> Yes</span>
-            <span role="cell" class="t-compare__them">No</span>
+
+          <!-- Right Others Illustration & Warning -->
+          <div class="t-vs__media">
+            <svg class="t-vs__warn" viewBox="0 0 60 54" fill="none" aria-hidden="true">
+              <path d="M30 4L56 49H4L30 4Z" fill="#FFFFFF" stroke="#C8102E" stroke-width="4.5" stroke-linejoin="round" />
+              <rect x="27.5" y="19" width="5" height="16" rx="2.5" fill="#0F0F0F" />
+              <circle cx="30" cy="41" r="3" fill="#0F0F0F" />
+            </svg>
+            <svg class="t-vs__others-art" viewBox="0 0 150 160" fill="none" aria-hidden="true">
+              <rect x="28" y="36" width="94" height="110" rx="14" fill="#D8C9B8" stroke="#8C7E6E" stroke-width="2" />
+              <rect x="44" y="18" width="62" height="20" rx="5" fill="#FFFFFF" stroke="#8C7E6E" stroke-width="2" />
+              <rect x="34" y="62" width="82" height="54" rx="4" fill="#F5F1EA" />
+              <path d="M52 68L98 110M98 68L52 110" stroke="#C8102E" stroke-width="9" stroke-linecap="round" opacity="0.35" />
+              <text x="75" y="94" text-anchor="middle" fill="#3E3A35" font-size="16" font-weight="800">Others</text>
+            </svg>
           </div>
         </div>
       </div>
@@ -4068,6 +4818,20 @@
 
       document.addEventListener('keydown', function (e) {
         if (!modal.hidden && e.key === 'Escape') closePolicy();
+      });
+    })();
+
+    /* Our Experts Carousel Arrows */
+    (function () {
+      var track = document.querySelector('[data-exp-track]');
+      var prev = document.querySelector('[data-exp-prev]');
+      var next = document.querySelector('[data-exp-next]');
+      if (!track || !prev || !next) return;
+      prev.addEventListener('click', function () {
+        track.scrollBy({ left: -track.clientWidth * 0.8, behavior: 'smooth' });
+      });
+      next.addEventListener('click', function () {
+        track.scrollBy({ left: track.clientWidth * 0.8, behavior: 'smooth' });
       });
     })();
   </script>
