@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="hi">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0F0F0F">
+  <title>Thank You For Order - Mirgi Mukti</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0F0F0F;
+      --surface: #F5F1EA;
+      --primary: #C8102E;
+      --primary-hover: #A50D25;
+      --text-dark: #0F0F0F;
+      --text-muted: #3E3A35;
+      --font-sans: "Noto Sans Devanagari", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg);
+      color: var(--text-dark);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      padding: 24px 14px 40px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .ty-sheet {
+      width: 100%;
+      max-width: 620px;
+      background: var(--surface);
+      border-radius: 18px;
+      padding: 24px 26px 28px;
+      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.55);
+      border: 1px solid rgba(245, 241, 234, 0.25);
+    }
+
+    /* Top Banner */
+    .ty-banner {
+      background: var(--primary);
+      color: #F5F1EA;
+      text-align: center;
+      padding: 15px 18px;
+      border-radius: 10px;
+      font-size: clamp(20px, 3.6vw, 28px);
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      box-shadow: 0 6px 18px rgba(200, 16, 46, 0.28);
+      margin-bottom: 18px;
+    }
+
+    /* Product Showcase Box */
+    .ty-product-box {
+      background: #FFFFFF;
+      border: 1.5px solid rgba(15, 15, 15, 0.14);
+      border-radius: 12px;
+      padding: 22px 18px 26px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .ty-product-box h1 {
+      margin: 0 0 6px;
+      font-size: clamp(20px, 3.4vw, 25px);
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: 0.4px;
+    }
+
+    .ty-product-sub {
+      margin: 0 0 18px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text-dark);
+      line-height: 1.45;
+    }
+
+    .ty-stage {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      padding-bottom: 4px;
+    }
+
+    .ty-truck {
+      position: absolute;
+      left: 6%;
+      top: 50%;
+      transform: translateY(-60%);
+      width: 78px;
+      height: auto;
+      pointer-events: none;
+    }
+
+    .ty-bottle-wrap {
+      position: relative;
+      display: inline-block;
+      width: 220px;
+      max-width: 72%;
+    }
+
+    .ty-bottle-wrap img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.14);
+    }
+
+    .ty-order-pill {
+      position: absolute;
+      left: 50%;
+      bottom: -20px;
+      transform: translateX(-50%);
+      background: var(--primary);
+      color: #F5F1EA;
+      border: 2.5px solid #FFFFFF;
+      border-radius: 999px;
+      padding: 8px 28px;
+      font-size: 16px;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: 0.5px;
+      box-shadow: 0 8px 20px rgba(200, 16, 46, 0.35);
+      white-space: nowrap;
+    }
+
+    /* Order Confirmation Heading */
+    .ty-confirm {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .ty-confirm h2 {
+      margin: 0 0 10px;
+      font-size: clamp(20px, 3.4vw, 25px);
+      font-weight: 800;
+      color: var(--text-dark);
+      line-height: 1.3;
+    }
+
+    .ty-confirm p {
+      margin: 0 auto;
+      font-size: 15.5px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    .ty-confirm strong.brand {
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    .ty-customer-meta {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 14px;
+      margin-top: 12px;
+      padding: 8px 14px;
+      background: rgba(200, 16, 46, 0.09);
+      border: 1px solid rgba(200, 16, 46, 0.25);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .ty-customer-meta span {
+      color: var(--primary);
+    }
+
+    /* Next Steps Banner */
+    .ty-next-banner {
+      background: var(--primary);
+      color: #F5F1EA;
+      text-align: center;
+      padding: 13px 16px;
+      border-radius: 10px;
+      font-size: clamp(19px, 3.2vw, 23px);
+      font-weight: 800;
+      box-shadow: 0 6px 16px rgba(200, 16, 46, 0.25);
+      margin-bottom: 20px;
+    }
+
+    /* Checklist */
+    .ty-list {
+      list-style: none;
+      margin: 0 0 24px;
+      padding: 0;
+      display: grid;
+      gap: 16px;
+    }
+
+    .ty-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--text-dark);
+    }
+
+    .ty-check {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: var(--primary);
+      color: #F5F1EA;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 3px;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .ty-list strong.hl {
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    /* Closing Reassurance */
+    .ty-closing {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .ty-closing p {
+      margin: 0 0 14px;
+      font-size: 15.5px;
+      line-height: 1.65;
+      color: var(--text-muted);
+    }
+
+    .ty-closing strong.brand {
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    .ty-tagline {
+      margin: 0 0 20px;
+      font-size: clamp(18px, 3vw, 22px);
+      font-weight: 800;
+      color: var(--text-dark);
+    }
+
+    .ty-back-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      height: 52px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #F5F1EA;
+      font-size: 16px;
+      font-weight: 700;
+      box-shadow: 0 10px 24px rgba(200, 16, 46, 0.32);
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .ty-back-btn:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    /* Footer Disclaimer */
+    .ty-disclaimer {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(15, 15, 15, 0.12);
+      font-size: 12.5px;
+      line-height: 1.6;
+      color: #5A554E;
+      text-align: left;
+    }
+
+    .ty-disclaimer strong {
+      color: var(--primary);
+    }
+
+    @media (max-width: 520px) {
+      .ty-sheet {
+        padding: 18px 16px 22px;
+      }
+
+      .ty-truck {
+        display: none;
+      }
+
+      .ty-bottle-wrap {
+        width: 190px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="ty-sheet">
+    <div class="ty-banner">Thank You For Order</div>
+
+    <section class="ty-product-box" aria-label="Mirgi Mukti Capsule">
+      <h1>MIRGI MUKTI CAPSULE</h1>
+      <p class="ty-product-sub">Supports Brain &amp; Nerve Health, Reduces Seizures – Naturally, Safely.</p>
+
+      <div class="ty-stage">
+        <!-- Delivery Route Illustration -->
+        <svg class="ty-truck" viewBox="0 0 90 95" fill="none" aria-hidden="true">
+          <path d="M46 10c-8.3 0-15 6.7-15 15 0 11.2 15 26 15 26s15-14.8 15-26c0-8.3-6.7-15-15-15z" fill="#C8102E" />
+          <circle cx="46" cy="25" r="5.5" fill="#F5F1EA" />
+          <path d="M46 51c12 4 18 13 6 20-8 5-18 2-22 8" stroke="#0F0F0F" stroke-width="2.5" stroke-linecap="round"
+            stroke-dasharray="4 4" />
+          <rect x="6" y="64" width="32" height="20" rx="3" fill="#C8102E" />
+          <path d="M38 69h11l6 7v8H38V69z" fill="#0F0F0F" />
+          <circle cx="16" cy="86" r="4.5" fill="#0F0F0F" stroke="#F5F1EA" stroke-width="1.5" />
+          <circle cx="46" cy="86" r="4.5" fill="#0F0F0F" stroke="#F5F1EA" stroke-width="1.5" />
+        </svg>
+
+        <div class="ty-bottle-wrap">
+          <img src="images/mirgi-mukti-bottle.avif" alt="Mirgi Mukti Capsule">
+        </div>
+      </div>
+    </section>
+
+    <section class="ty-confirm">
+      <h2>आपका ऑर्डर सफलतापूर्वक प्लेस हो गया है!</h2>
+      <p>
+        <strong class="brand">Mirgi Mukti</strong> पर भरोसा जताने के लिए आपका दिल से धन्यवाद! अब आपकी मिर्गी के दौरों से
+        मुक्ति की नई यात्रा शुरू हो चुकी है – और इसमें हर कदम पर हम आपके साथ हैं।
+      </p>
+    </section>
+
+    <div class="ty-next-banner">अब आगे क्या होगा?</div>
+
+    <ul class="ty-list">
+      <li>
+        <span class="ty-check" aria-hidden="true">✓</span>
+        <div>
+          <strong class="hl">ऑर्डर अपडेट्स</strong> – आपको SMS और ईमेल के माध्यम से आपके ऑर्डर की पूरी जानकारी और ट्रैकिंग
+          लिंक भेजा जाएगा। हर स्टेप की जानकारी आपको समय पर मिलती रहेगी।
+        </div>
+      </li>
+      <li>
+        <span class="ty-check" aria-hidden="true">✓</span>
+        <div>
+          <strong class="hl">तेज़ डिलीवरी प्रोसेस</strong> – आपका ऑर्डर 24 घंटों के भीतर डिस्पैच किया जाएगा और 3-7
+          कार्यदिवसों में सुरक्षित रूप से आपके घर पहुंचेगा।
+        </div>
+      </li>
+      <li>
+        <span class="ty-check" aria-hidden="true">✓</span>
+        <div>
+          <strong class="hl">फ्री हेल्थ गाइड</strong> – हम आपके साथ एक “Seizure Support Tips Guide” और आयुर्वेद
+          विशेषज्ञों के कुछ खास निर्देश भेज रहे हैं – ताकि आपको जल्दी और असरदार फायदा मिल सके।
+        </div>
+      </li>
+      <li>
+        <span class="ty-check" aria-hidden="true">✓</span>
+        <div>
+          <strong class="hl">अलर्ट्स और ऑफ़र</strong> – भविष्य में हेल्थ टिप्स, प्रोडक्ट अपडेट्स और एक्सक्लूसिव ऑफ़र्स
+          पाने के लिए कृपया हमारे SMS और ईमेल नोटिफिकेशन्स चेक करते रहें।
+        </div>
+      </li>
+    </ul>
+
+    <section class="ty-closing">
+      <p>
+        अब दौरे नहीं, सिर्फ़ सुकून <strong class="brand">Mirgi Mukti</strong> के साथ आपका जीवन फिर से संतुलित और
+        शांतिपूर्ण बनने की ओर बढ़ रहा है। हमें खुशी है कि आपने अपने जीवन में बदलाव लाने के लिए हमें चुना।
+      </p>
+      <div class="ty-tagline">आपका भरोसा – हमारी ज़िम्मेदारी।</div>
+      <a href="index.html" class="ty-back-btn">← होमपेज पर वापस जाएं</a>
+    </section>
+
+    <footer class="ty-disclaimer">
+      <strong>Disclaimer</strong> – Mirgi Mukti Capsule is an Ayurvedic supplement. Results may vary from person to
+      person. This product is not intended to diagnose, treat, cure, or prevent any disease. Please consult your doctor
+      before use if you have any medical condition.
+    </footer>
+  </main>
+</body>
+
+</html>

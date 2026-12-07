@@ -1,0 +1,4078 @@
+<!doctype html>
+<html class="js" lang="hi">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0F0F0F">
+  <title>Mirgi Mukti - Natural Ayurvedic Supplement</title>
+
+  <meta name="description"
+    content="Mirgi Mukti एक खास Ayurvedic Herbal Supplement है, जिसे 5 पारंपरिक जड़ी-बूटियों के संयोजन से तैयार किया गया है। यह दिमाग, नसों की मजबूती और मानसिक शांति को सपोर्ट करने में मदद करता है।">
+
+  <meta property="og:site_name" content="Mirgi Mukti">
+  <meta property="og:title" content="Mirgi Mukti - Natural Ayurvedic Supplement">
+  <meta property="og:type" content="product">
+  <meta property="og:description"
+    content="Mirgi Mukti एक खास Ayurvedic Herbal Supplement है, जिसे 5 पारंपरिक जड़ी-बूटियों से तैयार किया गया है।">
+  <meta property="og:price:amount" content="2499.00">
+  <meta property="og:price:currency" content="INR">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0F0F0F;
+      --bg-soft: #181818;
+      --surface: #F5F1EA;
+      --text: #F5F1EA;
+      --text-muted: rgba(245, 241, 234, 0.78);
+      --primary: #C8102E;
+      --primary-hover: #A50D25;
+      --highlight: #C8102E;
+      --highlight-soft: rgba(200, 16, 46, 0.14);
+      --border: rgba(245, 241, 234, 0.16);
+      --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --font-sans: "Noto Sans Devanagari", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    button,
+    a,
+    summary,
+    input {
+      touch-action: manipulation;
+      font-family: inherit;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      border: 0;
+    }
+
+    .t-wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Announcement & Header */
+    .t-ann {
+      background: var(--primary);
+      color: #F7F4EB;
+      text-align: center;
+      padding: 9px 16px;
+      font-size: 13.5px;
+      font-weight: 500;
+      border-bottom: 2px solid var(--highlight);
+    }
+
+    .t-ann a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      justify-content: center;
+    }
+
+    .t-ann span.t-ann__hl {
+      color: var(--highlight);
+      font-weight: 700;
+    }
+
+    /* Hero / PDP Section */
+    .t-pdp {
+      padding: 36px 20px 56px;
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    .t-pdp__grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr);
+      gap: 44px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .t-pdp {
+        padding: 20px 14px 40px;
+      }
+
+      .t-pdp__grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+    }
+
+    .t-pdp__media,
+    .t-pdp__info {
+      min-width: 0;
+      width: 100%;
+    }
+
+    .t-pdp__media {
+      position: sticky;
+      top: 76px;
+    }
+
+    @media (max-width: 900px) {
+      .t-pdp__media {
+        position: static;
+      }
+    }
+
+    .t-pdp__stage {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+
+    .t-pdp__main {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .t-pdp__main::-webkit-scrollbar {
+      display: none;
+    }
+
+    .t-pdp__slide {
+      flex: 0 0 100%;
+      scroll-snap-align: start;
+      cursor: zoom-in;
+      aspect-ratio: 1 / 1;
+      background: var(--surface);
+    }
+
+    .t-pdp__slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .t-stage-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 3;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: rgba(247, 244, 235, 0.92);
+      color: var(--primary);
+      font-size: 20px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .t-stage-nav:hover {
+      background: var(--primary);
+      color: #F7F4EB;
+    }
+
+    .t-stage-nav--prev {
+      left: 12px;
+    }
+
+    .t-stage-nav--next {
+      right: 12px;
+    }
+
+    .t-pdp__thumbs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+      padding: 2px 0;
+      width: 100%;
+    }
+
+    .t-pdp__thumb {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      height: auto;
+      padding: 0;
+      border-radius: 12px;
+      border: 2px solid transparent;
+      background: var(--surface);
+      overflow: hidden;
+      cursor: pointer;
+      opacity: 0.78;
+      transition: all 0.2s;
+    }
+
+    .t-pdp__thumb:hover {
+      opacity: 1;
+    }
+
+    .t-pdp__thumb.is-on {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 2px var(--highlight);
+      opacity: 1;
+    }
+
+    .t-pdp__thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Info Column */
+    .t-pdp__kicker {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--highlight-soft);
+      border: 1px solid rgba(228, 203, 53, 0.65);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .t-pdp__title {
+      margin: 0 0 8px;
+      font-size: clamp(26px, 3.2vw, 36px);
+      line-height: 1.25;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .t-pdp__rate {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 14px;
+      font-size: 14.5px;
+      cursor: pointer;
+      padding: 4px 10px 4px 0;
+    }
+
+    .t-pdp__stars {
+      color: var(--highlight);
+      font-size: 17px;
+      letter-spacing: 1px;
+      text-shadow: 0 1px 1px rgba(37, 41, 35, 0.22);
+    }
+
+    .t-pdp__rate b {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .t-pdp__rate span:last-child {
+      color: var(--text-muted);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .t-pdp__chips {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .t-pdp__chips b {
+      font-size: 13px;
+      color: var(--primary);
+      margin-right: 2px;
+    }
+
+    .t-pdp__chips span {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .t-pdp__chips span svg {
+      width: 14px;
+      height: 14px;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .t-pdp__blurb {
+      margin: 0 0 16px;
+      font-size: 15.5px;
+      color: var(--text-muted);
+    }
+
+    .t-pdp__trust {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0 0 18px;
+    }
+
+    .t-pdp__trust span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+      background: rgba(18, 69, 45, 0.08);
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+
+    .t-pdp__price-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .t-pdp__price {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .t-pdp__now {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.1;
+    }
+
+    .t-pdp__was {
+      text-decoration: line-through;
+      color: var(--text-muted);
+      font-size: 17px;
+    }
+
+    .t-pdp__off {
+      background: var(--highlight);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .t-pdp__tax {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .t-offer-banner {
+      margin-top: 10px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: var(--highlight-soft);
+      border: 1px dashed var(--primary);
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .t-offer-dot {
+      background: var(--highlight);
+      color: var(--text);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    /* Buy Form */
+    .t-pdp__buy {
+      display: flex;
+      align-items: stretch;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 600px) {
+      .t-pdp__buy {
+        flex-wrap: wrap;
+      }
+    }
+
+    .t-qty {
+      display: inline-flex;
+      align-items: center;
+      background: var(--surface);
+      border: 1.5px solid var(--primary);
+      border-radius: 12px;
+      overflow: hidden;
+      height: 54px;
+      flex-shrink: 0;
+    }
+
+    .t-qty button {
+      width: 40px;
+      height: 100%;
+      border: 0;
+      background: transparent;
+      color: var(--primary);
+      font-size: 20px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    .t-qty button:hover {
+      background: var(--bg-soft);
+    }
+
+    .t-qty input {
+      width: 44px;
+      height: 100%;
+      border: 0;
+      text-align: center;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      background: transparent;
+      -moz-appearance: textfield;
+    }
+
+    .t-qty input::-webkit-outer-spin-button,
+    .t-qty input::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    .t-pdp__btns {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (max-width: 600px) {
+      .t-pdp__btns {
+        flex: 1 1 100%;
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .t-btn {
+      height: 54px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.2s;
+    }
+
+    .t-btn--ghost {
+      background: var(--surface);
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+    }
+
+    .t-btn--ghost:hover {
+      background: var(--bg-soft);
+    }
+
+    .t-btn-wrap {
+      position: relative;
+      width: 100%;
+    }
+
+    .t-btn-tag {
+      position: absolute;
+      top: -10px;
+      right: 10px;
+      z-index: 2;
+      background: var(--highlight);
+      color: var(--text);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 999px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+      white-space: nowrap;
+    }
+
+    #gokwik-buy-now {
+      width: 100%;
+      height: 54px;
+      border: 0;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #F7F4EB;
+      font-size: 15.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 8px 20px rgba(18, 69, 45, 0.25);
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    #gokwik-buy-now:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .t-pdp__err {
+      color: #b42318;
+      font-size: 13px;
+      font-weight: 600;
+      margin: 6px 0 12px;
+    }
+
+    .t-pdp__pts {
+      list-style: none;
+      padding: 14px 16px;
+      margin: 0 0 18px;
+      background: var(--bg-soft);
+      border-radius: var(--radius-md);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px 14px;
+    }
+
+    @media (max-width: 560px) {
+      .t-pdp__pts {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .t-pdp__pts li {
+      position: relative;
+      padding-left: 24px;
+      font-size: 13.8px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .t-pdp__pts li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 1px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: var(--highlight);
+      font-size: 11px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Accordions */
+    .t-acc {
+      border-top: 1px solid var(--border);
+    }
+
+    .t-acc details {
+      border-bottom: 1px solid var(--border);
+      padding: 12px 0;
+    }
+
+    .t-acc summary {
+      list-style: none;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 15.5px;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 2px 0;
+    }
+
+    .t-acc summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .t-acc summary::after {
+      content: "+";
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--primary);
+      transition: transform 0.2s;
+    }
+
+    .t-acc details[open] summary::after {
+      content: "−";
+    }
+
+    .t-acc ul,
+    .t-acc ol {
+      margin: 10px 0 4px;
+      padding-left: 20px;
+      font-size: 14.5px;
+      color: var(--text-muted);
+    }
+
+    .t-acc li {
+      margin-bottom: 5px;
+    }
+
+    .t-acc p {
+      margin: 10px 0 4px;
+      font-size: 14.5px;
+      color: var(--text-muted);
+    }
+
+    .t-acc__tip {
+      background: var(--highlight-soft);
+      border-left: 3px solid var(--highlight);
+      padding: 8px 12px;
+      border-radius: 6px;
+      color: var(--text) !important;
+      font-weight: 600;
+      margin-top: 10px !important;
+    }
+
+    .t-pdp__note {
+      margin: 14px 0 0;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    /* Common Section Headings */
+    .t-sec {
+      padding: 64px 0;
+    }
+
+    @media (max-width: 749px) {
+      .t-sec {
+        padding: 44px 0;
+      }
+    }
+
+    .t-eyebrow {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: var(--primary);
+      background: var(--highlight);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin: 0 0 12px;
+    }
+
+    .t-h2 {
+      margin: 0 0 14px;
+      font-size: clamp(24px, 3vw, 34px);
+      line-height: 1.28;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    /* Why Section (Hero Banner + 4 Cards) */
+    .t-about2 {
+      padding: 20px 20px 64px;
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    .t-about2__hero {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: var(--primary);
+      color: #F7F4EB;
+      box-shadow: var(--shadow-md);
+    }
+
+    .t-about2__bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.22;
+      mix-blend-mode: luminosity;
+    }
+
+    .t-about2__content {
+      position: relative;
+      z-index: 2;
+      padding: 48px 36px;
+      background: linear-gradient(135deg, rgba(35, 66, 50, 0.94), rgba(26, 51, 38, 0.84));
+    }
+
+    @media (max-width: 749px) {
+      .t-about2 {
+        padding: 12px 14px 44px;
+      }
+
+      .t-about2__content {
+        padding: 30px 18px;
+      }
+    }
+
+    .t-about2__head {
+      max-width: 680px;
+      margin-bottom: 32px;
+    }
+
+    .t-about2__head h2 {
+      margin: 0 0 10px;
+      font-size: clamp(24px, 3vw, 34px);
+      line-height: 1.3;
+      font-weight: 800;
+      color: #F7F4EB;
+    }
+
+    .t-about2__head p {
+      margin: 0;
+      font-size: 16px;
+      color: rgba(247, 244, 235, 0.88);
+    }
+
+    .t-about2__cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    @media (max-width: 960px) {
+      .t-about2__cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .t-about2__cards {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .t-about2__card {
+      background: rgba(247, 244, 235, 0.08);
+      border: 1px solid rgba(228, 203, 53, 0.32);
+      border-radius: var(--radius-md);
+      padding: 22px 20px;
+      backdrop-filter: blur(6px);
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .t-about2__card:hover {
+      transform: translateY(-3px);
+      border-color: var(--highlight);
+    }
+
+    .t-about2__card svg {
+      width: 30px;
+      height: 30px;
+      stroke: var(--highlight);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      margin-bottom: 14px;
+    }
+
+    .t-about2__card h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--highlight);
+    }
+
+    .t-about2__card p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.6;
+      color: rgba(247, 244, 235, 0.9);
+    }
+
+    /* 4 Simple Steps */
+    .t-steps2 {
+      padding: 64px 20px;
+      background: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .t-steps2__wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    .t-steps2__head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 38px;
+    }
+
+    .t-steps2__head h2 {
+      margin: 0 0 10px;
+      font-size: clamp(24px, 3vw, 34px);
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .t-steps2__head p {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 15.5px;
+    }
+
+    .t-steps2__list {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    @media (max-width: 960px) {
+      .t-steps2__list {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .t-steps2__list {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .t-steps2__card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .t-steps2__media {
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      background: var(--bg);
+    }
+
+    .t-steps2__media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s;
+    }
+
+    .t-steps2__card:hover .t-steps2__media img {
+      transform: scale(1.04);
+    }
+
+    .t-steps2__body {
+      padding: 18px;
+    }
+
+    .t-steps2__row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .t-steps2__pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--primary);
+      color: var(--highlight);
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .t-steps2__pill i {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--highlight);
+    }
+
+    .t-steps2__line {
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    .t-steps2__body h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .t-steps2__body p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .t-steps2__note {
+      text-align: center;
+      margin: 26px 0 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Ingredients Carousel */
+    .t-ingc {
+      padding: 64px 0;
+    }
+
+    .t-ingc__eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--primary);
+      background: var(--highlight);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .t-ingc__h {
+      margin: 0 0 28px;
+      font-size: clamp(24px, 3vw, 34px);
+      font-weight: 800;
+      color: var(--primary);
+      max-width: 720px;
+    }
+
+    .t-ingc__track {
+      display: flex;
+      gap: 18px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 10px;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .t-ingc__track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .t-ingc__card {
+      flex: 0 0 calc(25% - 14px);
+      min-width: 245px;
+      scroll-snap-align: start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (max-width: 749px) {
+      .t-ingc__card {
+        flex: 0 0 74%;
+      }
+    }
+
+    .t-ingc__img {
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      background: var(--bg-soft);
+    }
+
+    .t-ingc__img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .t-ingc__body {
+      padding: 18px;
+    }
+
+    .t-ingc__body h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      line-height: 1.35;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .t-ingc__body p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    .t-ingc__nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 18px;
+    }
+
+    .t-ingc__dots {
+      display: flex;
+      gap: 7px;
+    }
+
+    .t-ingc__dots i {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: rgba(18, 69, 45, 0.2);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .t-ingc__dots i.on {
+      width: 24px;
+      border-radius: 999px;
+      background: var(--primary);
+    }
+
+    .t-ingc__btns {
+      display: flex;
+      gap: 8px;
+    }
+
+    .t-ingc__btns button {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1.5px solid var(--primary);
+      background: var(--surface);
+      color: var(--primary);
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .t-ingc__btns button:hover:not(:disabled) {
+      background: var(--primary);
+      color: var(--highlight);
+    }
+
+    .t-ingc__btns button:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    .t-ingc__note {
+      margin: 16px 0 0;
+      font-size: 12.8px;
+      color: var(--text-muted);
+    }
+
+    /* Stats Grid */
+    .t-stats {
+      background: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .t-stats .t-h2 {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .t-stats__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    @media (max-width: 900px) {
+      .t-stats__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .t-stats__grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .t-stats__tile {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      min-height: 220px;
+    }
+
+    .t-stats__tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .t-stats__card {
+      border-radius: var(--radius-md);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .t-stats__card--1,
+    .t-stats__card--3 {
+      background: var(--primary);
+      color: #F7F4EB;
+    }
+
+    .t-stats__card--1 b,
+    .t-stats__card--3 b {
+      color: var(--highlight);
+    }
+
+    .t-stats__card--2,
+    .t-stats__card--4 {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .t-stats__card--2 b,
+    .t-stats__card--4 b {
+      color: var(--primary);
+    }
+
+    .t-stats__card b {
+      font-size: clamp(22px, 2.4vw, 28px);
+      line-height: 1.25;
+      font-weight: 800;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .t-stats__card b svg {
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+    }
+
+    .t-stats__card p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+
+    .t-stats__note {
+      text-align: center;
+      margin: 22px auto 0;
+      max-width: 760px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    /* Comparison Table */
+    .t-compare .t-h2 {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .t-compare__table {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+
+    .t-compare__row {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .t-compare__row:last-child {
+      border-bottom: 0;
+    }
+
+    .t-compare__row span {
+      padding: 16px 18px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .t-compare__row--head {
+      background: var(--bg-soft);
+      font-weight: 800;
+    }
+
+    .t-compare__row--head span {
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .t-compare__us {
+      background: var(--primary);
+      color: #F7F4EB !important;
+      text-align: center;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .t-compare__row--head .t-compare__us {
+      color: var(--highlight) !important;
+    }
+
+    .t-compare__us i {
+      font-style: normal;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--highlight);
+      color: var(--text);
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .t-compare__them {
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 600px) {
+      .t-compare__row span {
+        padding: 12px 10px;
+        font-size: 13.5px;
+      }
+    }
+
+    /* Reviews Section */
+    .t-jdgm {
+      padding: 64px 20px;
+      background: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .t-jdgm__wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .t-jdgm__h {
+      text-align: center;
+      margin: 0 0 28px;
+      font-size: clamp(24px, 3vw, 34px);
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .t-rev-summary {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (max-width: 700px) {
+      .t-rev-summary {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+    }
+
+    .t-rev-score {
+      text-align: center;
+      padding-right: 20px;
+      border-right: 1px solid var(--border);
+    }
+
+    @media (max-width: 700px) {
+      .t-rev-score {
+        border-right: 0;
+        border-bottom: 1px solid var(--border);
+        padding: 0 0 16px;
+      }
+    }
+
+    .t-rev-score__num {
+      font-size: 42px;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1;
+    }
+
+    .t-rev-score__stars {
+      color: var(--highlight);
+      font-size: 22px;
+      margin: 6px 0;
+      text-shadow: 0 1px 1px rgba(37, 41, 35, 0.25);
+    }
+
+    .t-rev-score__count {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .t-hist {
+      display: grid;
+      gap: 8px;
+    }
+
+    .t-hist__row {
+      display: grid;
+      grid-template-columns: 64px 1fr 48px;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .t-hist__bar {
+      height: 10px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      overflow: hidden;
+    }
+
+    .t-hist__fill {
+      height: 100%;
+      background: var(--primary);
+      border-radius: 999px;
+    }
+
+    .t-rev-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    @media (max-width: 760px) {
+      .t-rev-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .t-rev-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .t-rev-card__top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .t-rev-card__user {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .t-rev-card__avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: var(--highlight);
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+    }
+
+    .t-rev-card__name {
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+
+    .t-rev-card__badge {
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--highlight-soft);
+      color: var(--primary);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .t-rev-card__stars {
+      color: var(--highlight);
+      font-size: 15px;
+      text-shadow: 0 1px 1px rgba(37, 41, 35, 0.25);
+    }
+
+    .t-rev-card__title {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .t-rev-card__body {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .t-rev-card__date {
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* FAQ */
+    .t-faq {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .t-faq .t-eyebrow,
+    .t-faq .t-h2 {
+      display: block;
+      width: fit-content;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .t-faq .t-h2 {
+      margin-bottom: 28px;
+    }
+
+    .t-faq details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .t-faq summary {
+      list-style: none;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 15.5px;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .t-faq summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .t-faq summary::after {
+      content: "+";
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .t-faq details[open] summary::after {
+      content: "−";
+    }
+
+    .t-faq details p {
+      margin: 12px 0 2px;
+      font-size: 14.5px;
+      color: var(--text-muted);
+    }
+
+    /* Sticky Bottom Bar */
+    .t-stky {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 45;
+      background: var(--primary);
+      color: #F7F4EB;
+      border-top: 2px solid var(--highlight);
+      box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.16);
+      transform: translateY(110%);
+      transition: transform 0.25s ease;
+    }
+
+    .t-stky.on {
+      transform: translateY(0);
+    }
+
+    .t-stky__in {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .t-stky__info {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .t-stky__t {
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .t-stky__p {
+      font-weight: 800;
+      font-size: 17px;
+      color: var(--highlight);
+    }
+
+    .t-stky__btn {
+      background: var(--highlight);
+      color: var(--text);
+      border: 0;
+      border-radius: 10px;
+      padding: 10px 22px;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 0.15s;
+    }
+
+    .t-stky__btn:hover {
+      transform: translateY(-1px);
+    }
+
+    /* Footer */
+    .t-footer {
+      background: var(--primary);
+      color: #F7F4EB;
+      padding: 44px 20px 28px;
+      border-top: 3px solid var(--highlight);
+    }
+
+    .t-footer__in {
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    .t-footer__name {
+      margin: 0 0 6px;
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--highlight);
+    }
+
+    .t-footer__tag {
+      margin: 0 0 6px;
+      font-size: 15px;
+      color: rgba(247, 244, 235, 0.9);
+    }
+
+    .t-footer__hash {
+      margin: 0;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--highlight);
+    }
+
+    .t-footer__line {
+      max-width: 1240px;
+      margin: 24px auto 18px;
+      height: 1px;
+      background: rgba(247, 244, 235, 0.18);
+    }
+
+    .t-footer__bar {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .t-footer__social {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 12px;
+    }
+
+    .t-footer__social a {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(247, 244, 235, 0.12);
+      color: var(--highlight);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s;
+    }
+
+    .t-footer__social a:hover {
+      background: var(--highlight);
+      color: var(--text);
+    }
+
+    .t-footer__social svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .t-footer__copy {
+      margin: 0;
+      font-size: 13px;
+      color: rgba(247, 244, 235, 0.8);
+    }
+
+    /* Lightbox */
+    .t-lb {
+      position: fixed;
+      inset: 0;
+      z-index: 2147483647;
+      background: rgba(35, 66, 50, 0.94);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .t-lb[hidden] {
+      display: none;
+    }
+
+    .t-lb__img {
+      max-width: min(92vw, 1000px);
+      max-height: 86vh;
+      object-fit: contain;
+      border-radius: 14px;
+      border: 2px solid var(--highlight);
+    }
+
+    .t-lb button {
+      position: absolute;
+      border: 0;
+      background: var(--highlight);
+      color: var(--text);
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .t-lb__x {
+      top: 18px;
+      right: 18px;
+    }
+
+    .t-lb__p {
+      left: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .t-lb__n {
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    html.t-lb-on {
+      overflow: hidden;
+    }
+
+    /* Order Form Section */
+    .t-order-card {
+      max-width: 560px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1.5px solid var(--primary);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .t-order-card__head {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .t-order-card__head .t-h2 {
+      margin-bottom: 6px;
+    }
+
+    .t-order-card__head p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--text-muted);
+    }
+
+    .t-order-form {
+      display: grid;
+      gap: 14px;
+    }
+
+    .t-order-field {
+      display: grid;
+      gap: 6px;
+    }
+
+    .t-order-field label {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .t-order-field input {
+      width: 100%;
+      height: 48px;
+      padding: 0 14px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 15px;
+      font-family: inherit;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .t-order-field input:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: var(--surface);
+    }
+
+    .t-order-submit {
+      width: 100%;
+      height: 52px;
+      margin-top: 4px;
+      border: 0;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #FAF8F3;
+      font-size: 16px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 8px 20px rgba(35, 66, 50, 0.22);
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .t-order-submit:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .t-order-success {
+      margin: 4px 0 0;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--highlight-soft);
+      border: 1px solid var(--highlight);
+      color: var(--primary);
+      font-size: 14px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .t-order-card {
+        padding: 24px 16px;
+      }
+    }
+
+    /* Enhanced Responsive & Mobile Ergonomics */
+    html,
+    body {
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
+    button,
+    a,
+    summary,
+    input {
+      touch-action: manipulation;
+    }
+
+    .t-pdp__main,
+    .t-pdp__thumbs,
+    .t-ingc__track {
+      -webkit-overflow-scrolling: touch;
+    }
+
+    @media (max-width: 900px) {
+      .t-pdp {
+        padding: 24px 16px 44px;
+      }
+
+      .t-sec,
+      .t-jdgm {
+        padding: 48px 16px;
+      }
+
+      .t-about2__hero {
+        min-height: 280px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .t-ann {
+        font-size: 12px;
+        padding: 8px 12px;
+        line-height: 1.45;
+      }
+
+      .t-pdp {
+        padding: 16px 14px 36px;
+      }
+
+      .t-pdp__grid {
+        gap: 20px;
+      }
+
+      .t-stage-nav {
+        width: 36px;
+        height: 36px;
+        font-size: 22px;
+      }
+
+      .t-pdp__thumb {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+      }
+
+      .t-pdp__buy {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+      }
+
+      .t-qty {
+        align-self: flex-start;
+      }
+
+      .t-pdp__btns {
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .t-pdp__btns>*,
+      .t-btn-wrap,
+      .t-btn {
+        width: 100%;
+        min-height: 48px;
+      }
+
+      .t-sec,
+      .t-jdgm {
+        padding: 40px 14px;
+      }
+
+      .t-ingc__card {
+        min-width: min(80vw, 260px);
+      }
+
+      .t-rev-summary {
+        padding: 18px 14px;
+      }
+
+      .t-rev-card {
+        padding: 16px 14px;
+      }
+
+      .t-rev-card__top {
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .t-faq details {
+        padding: 14px 16px;
+      }
+
+      .t-faq summary {
+        font-size: 14.5px;
+      }
+
+      .t-stky__in {
+        padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+        gap: 10px;
+      }
+
+      .t-stky__info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+      }
+
+      .t-stky__t {
+        font-size: 13px;
+        line-height: 1.2;
+      }
+
+      .t-stky__p {
+        font-size: 15px;
+        line-height: 1.2;
+      }
+
+      .t-stky__btn {
+        padding: 10px 16px;
+        font-size: 13.5px;
+        flex-shrink: 0;
+      }
+
+      .t-footer {
+        padding: 32px 16px 84px;
+      }
+
+      .t-footer__bar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .t-lb button {
+        width: 38px;
+        height: 38px;
+        font-size: 22px;
+      }
+
+      .t-lb__x {
+        top: 12px;
+        right: 12px;
+      }
+
+      .t-lb__p {
+        left: 8px;
+      }
+
+      .t-lb__n {
+        right: 8px;
+      }
+    }
+
+    /* Phone Image Clarity & Visual Framing */
+    .t-pdp__main,
+    .t-ingc__track {
+      scroll-snap-type: x mandatory;
+    }
+
+    .t-pdp__slide,
+    .t-ingc__card {
+      scroll-snap-align: start;
+    }
+
+    .t-pdp__slide {
+      background: var(--bg-soft);
+    }
+
+    .t-pdp__slide img {
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .t-about2__bg {
+      opacity: 0.28;
+      object-position: center;
+    }
+
+    @media (max-width: 600px) {
+      .t-pdp__stage {
+        border-radius: 14px;
+      }
+
+      .t-pdp__slide {
+        aspect-ratio: 1 / 1;
+        max-height: none;
+      }
+
+      .t-pdp__thumbs {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 8px;
+        padding: 2px 0;
+      }
+
+      .t-pdp__btns {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .t-steps2__media {
+        aspect-ratio: 4 / 3;
+      }
+
+      .t-steps2__media img {
+        object-position: center;
+      }
+
+      .t-ingc__img {
+        aspect-ratio: 4 / 3;
+      }
+
+      .t-ingc__img img {
+        object-position: center;
+      }
+
+      .t-stats__tile {
+        aspect-ratio: 16 / 10;
+        min-height: 0;
+        max-height: 240px;
+      }
+
+      .t-stats__tile img {
+        object-position: center;
+      }
+
+      .t-stats__card {
+        padding: 22px 18px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .t-compare__row span {
+        padding: 10px 6px;
+        font-size: 12.5px;
+      }
+
+      .t-compare__us i {
+        width: 24px;
+        height: 24px;
+        font-size: 13px;
+      }
+
+      .t-rev-bar-row {
+        grid-template-columns: 54px 1fr 40px;
+        gap: 8px;
+        font-size: 12.5px;
+      }
+    }
+    .t-pdp__slide--contain img {
+      object-fit: contain;
+      padding: 16px;
+      background: #F5F1EA;
+    }
+
+    /* =====================================================================
+       Theme Override: Deep Black (#0F0F0F), Crimson Red (#C8102E), Off White (#F5F1EA)
+       ===================================================================== */
+    body,
+    .t-pdp,
+    .t-steps2,
+    .t-ingc,
+    .t-stats,
+    .t-compare,
+    #order-form,
+    .t-jdgm,
+    #faq {
+      background-color: #0F0F0F;
+      color: #F5F1EA;
+    }
+
+    /* Announcement Bar */
+    .t-ann {
+      background: #0F0F0F;
+      color: #F5F1EA;
+      border-bottom: 2px solid #C8102E;
+    }
+    .t-ann span.t-ann__hl {
+      color: #C8102E;
+    }
+
+    /* Hero / PDP Section */
+    .t-pdp__kicker {
+      background: #C8102E;
+      color: #F5F1EA;
+      border-color: #C8102E;
+    }
+    .t-pdp__title,
+    .t-h2,
+    .t-steps2__head h2,
+    .t-ingc__h,
+    .t-jdgm__h,
+    .t-faq .t-h2 {
+      color: #F5F1EA;
+    }
+    .t-pdp__rate b,
+    .t-pdp__rate span:last-child,
+    .t-pdp__chips b {
+      color: #F5F1EA;
+    }
+    .t-pdp__rate span:last-child {
+      color: rgba(245, 241, 234, 0.78);
+    }
+    .t-pdp__stars {
+      color: #C8102E;
+      text-shadow: none;
+    }
+    .t-pdp__blurb {
+      color: rgba(245, 241, 234, 0.88);
+    }
+    .t-pdp__chips span {
+      background: #F5F1EA;
+      color: #0F0F0F;
+      border-color: rgba(245, 241, 234, 0.25);
+    }
+    .t-pdp__chips span svg {
+      color: #C8102E;
+    }
+    .t-pdp__trust span {
+      background: #F5F1EA;
+      color: #0F0F0F;
+      border: 1px solid rgba(245, 241, 234, 0.25);
+      padding: 7px 14px;
+      border-radius: 10px;
+    }
+    .t-pdp__trust span svg {
+      width: 16px;
+      height: 16px;
+      color: #C8102E;
+      flex-shrink: 0;
+    }
+
+    /* Off-White Cards (#F5F1EA) with readable dark text */
+    .t-pdp__price-box,
+    .t-pdp__pts,
+    .t-about2__card,
+    .t-steps2__card,
+    .t-ingc__card,
+    .t-stats__card,
+    .t-compare__table,
+    .t-order-card,
+    .t-rev-summary,
+    .t-rev-card,
+    .t-faq details {
+      background: #F5F1EA !important;
+      color: #0F0F0F !important;
+      border-color: rgba(245, 241, 234, 0.2) !important;
+    }
+
+    .t-pdp__now {
+      color: #C8102E;
+    }
+    .t-pdp__was,
+    .t-pdp__tax {
+      color: #4A4640;
+    }
+    .t-pdp__off,
+    .t-offer-dot {
+      background: #C8102E;
+      color: #F5F1EA;
+    }
+    .t-offer-banner {
+      background: rgba(200, 16, 46, 0.08);
+      border-color: #C8102E;
+      color: #0F0F0F;
+    }
+
+    /* CTA Buttons */
+    #gokwik-buy-now,
+    .t-order-submit,
+    .t-stky__btn {
+      background: #C8102E !important;
+      color: #F5F1EA !important;
+      box-shadow: 0 8px 22px rgba(200, 16, 46, 0.35);
+    }
+    #gokwik-buy-now:hover,
+    .t-order-submit:hover,
+    .t-stky__btn:hover {
+      background: #A50D25 !important;
+    }
+
+    .t-pdp__pts li {
+      color: #0F0F0F;
+    }
+    .t-pdp__pts li::before {
+      background: #C8102E;
+      color: #F5F1EA;
+    }
+
+    /* Hero Accordions on Dark Bg */
+    .t-acc {
+      border-top-color: rgba(245, 241, 234, 0.18);
+    }
+    .t-acc details {
+      border-bottom-color: rgba(245, 241, 234, 0.18);
+    }
+    .t-acc summary {
+      color: #F5F1EA;
+    }
+    .t-acc summary::after {
+      color: #C8102E;
+    }
+    .t-acc ul,
+    .t-acc ol,
+    .t-acc p {
+      color: rgba(245, 241, 234, 0.85);
+    }
+
+    /* Eyebrows & Badges */
+    .t-eyebrow,
+    .t-ingc__eyebrow span,
+    .t-steps2__pill {
+      background: #C8102E !important;
+      color: #F5F1EA !important;
+      border-color: #C8102E !important;
+    }
+    .t-steps2__pill i {
+      background: #F5F1EA !important;
+    }
+
+    /* Why Section */
+    .t-about2__hero {
+      background: #0F0F0F !important;
+      border: 1px solid rgba(245, 241, 234, 0.14);
+    }
+    .t-about2__bg {
+      opacity: 0.16 !important;
+      filter: grayscale(100%);
+    }
+    .t-about2__content {
+      background: linear-gradient(135deg, rgba(15, 15, 15, 0.92), rgba(15, 15, 15, 0.82)) !important;
+    }
+    .t-about2__head h2 {
+      color: #F5F1EA;
+    }
+    .t-about2__card svg {
+      color: #C8102E;
+      stroke: #C8102E;
+    }
+    .t-about2__card h3 {
+      color: #0F0F0F;
+    }
+    .t-about2__card p {
+      color: #3E3A35;
+    }
+
+    /* Steps Section */
+    .t-steps2__head p {
+      color: rgba(245, 241, 234, 0.8);
+    }
+    .t-steps2__line {
+      background: rgba(200, 16, 46, 0.25);
+    }
+    .t-steps2__body h3 {
+      color: #0F0F0F;
+    }
+    .t-steps2__body p {
+      color: #3E3A35;
+    }
+
+    /* Ingredients Carousel */
+    .t-ingc__body h3 {
+      color: #C8102E;
+    }
+    .t-ingc__body p {
+      color: #2B2824;
+    }
+    .t-ingc__dots i {
+      background: rgba(245, 241, 234, 0.3);
+    }
+    .t-ingc__dots i.on {
+      background: #C8102E;
+    }
+    .t-ingc__btns button {
+      background: #F5F1EA;
+      color: #0F0F0F;
+      border-color: rgba(245, 241, 234, 0.3);
+    }
+    .t-ingc__btns button:hover:not(:disabled) {
+      background: #C8102E;
+      color: #F5F1EA;
+      border-color: #C8102E;
+    }
+
+    /* Stats Section */
+    .t-stats__card b,
+    .t-stats__card b svg {
+      color: #C8102E;
+    }
+    .t-stats__card p {
+      color: #2B2824;
+    }
+
+    /* Comparison Table */
+    .t-compare__row--head {
+      background: #E8E1D5 !important;
+      color: #0F0F0F !important;
+    }
+    .t-compare__row--head span {
+      color: #0F0F0F !important;
+    }
+    .t-compare__row--head .t-compare__us,
+    .t-compare__us {
+      background: #C8102E !important;
+      color: #F5F1EA !important;
+    }
+    .t-compare__row:not(.t-compare__row--head) {
+      color: #0F0F0F;
+      border-top-color: rgba(15, 15, 15, 0.1);
+    }
+    .t-compare__us i {
+      background: #F5F1EA !important;
+      color: #C8102E !important;
+    }
+    .t-compare__them {
+      color: #4A4640 !important;
+    }
+
+    /* Order Form Card */
+    .t-order-card .t-h2 {
+      color: #0F0F0F !important;
+    }
+    .t-order-field label {
+      color: #0F0F0F;
+    }
+    .t-order-field input {
+      background: #FFFFFF;
+      color: #0F0F0F;
+      border-color: rgba(15, 15, 15, 0.22);
+    }
+    .t-order-field input:focus {
+      border-color: #C8102E;
+      box-shadow: 0 0 0 3px rgba(200, 16, 46, 0.15);
+    }
+    .t-order-success {
+      color: #0F0F0F;
+      background: rgba(200, 16, 46, 0.1);
+      border-left: 4px solid #C8102E;
+      padding: 10px 14px;
+      border-radius: 8px;
+    }
+
+    /* Reviews Section */
+    .t-rev-score__num {
+      color: #0F0F0F;
+    }
+    .t-rev-score__stars,
+    .t-rev-card__stars {
+      color: #C8102E;
+    }
+    .t-rev-score__count,
+    .t-rev-card__date,
+    .t-hist__row {
+      color: #4A4640;
+    }
+    .t-hist__bar {
+      background: rgba(15, 15, 15, 0.12);
+    }
+    .t-hist__fill {
+      background: #C8102E;
+    }
+    .t-rev-card__avatar {
+      width: 64px !important;
+      height: 64px !important;
+      min-width: 64px;
+      background: #C8102E;
+      color: #F5F1EA;
+      overflow: hidden;
+      border: 2.5px solid #C8102E;
+      box-shadow: 0 3px 10px rgba(15, 15, 15, 0.15);
+    }
+    .t-rev-card__avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 50%;
+      display: block;
+    }
+    .t-rev-card__name,
+    .t-rev-card__title {
+      color: #0F0F0F;
+    }
+    .t-rev-card__badge {
+      color: #C8102E;
+    }
+    .t-rev-card__body {
+      color: #2B2824;
+    }
+    .t-rev-card__photo {
+      margin: 12px 0 10px;
+      width: 88px;
+      height: 88px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1.5px solid rgba(15, 15, 15, 0.16);
+      background: #FFFFFF;
+      cursor: zoom-in;
+      box-shadow: 0 2px 8px rgba(15, 15, 15, 0.08);
+      transition: transform 0.15s, border-color 0.15s;
+    }
+    .t-rev-card__photo:hover {
+      transform: scale(1.04);
+      border-color: #C8102E;
+    }
+    .t-rev-card__photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    }
+
+    /* FAQ Section */
+    .t-faq details summary {
+      color: #0F0F0F;
+    }
+    .t-faq details summary::after {
+      color: #C8102E;
+    }
+    .t-faq details p {
+      color: #2B2824;
+    }
+
+    /* Footer & Sticky Bar */
+    .t-footer {
+      background: #0F0F0F !important;
+      color: #F5F1EA !important;
+      border-top: 2px solid #C8102E;
+    }
+    .t-footer p {
+      color: rgba(245, 241, 234, 0.82) !important;
+    }
+    .t-footer a {
+      color: #C8102E !important;
+    }
+    .t-footer a:hover {
+      color: #F5F1EA !important;
+    }
+    .t-stky {
+      background: #0F0F0F;
+      border-top: 2px solid #C8102E;
+      color: #F5F1EA;
+    }
+    .t-stky__p strong,
+    .t-stky__p small {
+      color: #F5F1EA;
+    }
+
+    /* Policy Modal */
+    .t-pm {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(15, 15, 15, 0.78);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .t-pm[hidden] {
+      display: none !important;
+    }
+    .t-pm__box {
+      width: 100%;
+      max-width: 540px;
+      max-height: 86vh;
+      background: #F5F1EA;
+      color: #0F0F0F;
+      border-radius: 20px;
+      border: 1px solid rgba(200, 16, 46, 0.25);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .t-pm__head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 18px 22px;
+      border-bottom: 1px solid rgba(15, 15, 15, 0.12);
+    }
+    .t-pm__title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+      color: #C8102E;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .t-pm__x {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 0;
+      background: rgba(200, 16, 46, 0.12);
+      color: #C8102E;
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s, color 0.15s;
+    }
+    .t-pm__x:hover {
+      background: #C8102E;
+      color: #F5F1EA;
+    }
+    .t-pm__body {
+      padding: 18px 22px;
+      overflow-y: auto;
+      font-size: 14.8px;
+      line-height: 1.65;
+      color: #2B2824;
+    }
+    .t-pm__pill {
+      display: inline-block;
+      background: rgba(200, 16, 46, 0.12);
+      color: #C8102E;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .t-pm__body p {
+      margin: 0 0 12px;
+    }
+    .t-pm__body ul {
+      margin: 0 0 14px;
+      padding-left: 0;
+      list-style: none;
+    }
+    .t-pm__body li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 8px;
+    }
+    .t-pm__body li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #C8102E;
+    }
+    .t-pm__callout {
+      background: rgba(200, 16, 46, 0.08);
+      border-left: 4px solid #C8102E;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin: 12px 0;
+      color: #0F0F0F;
+      font-weight: 500;
+    }
+    .t-pm__foot {
+      padding: 12px 22px 16px;
+      border-top: 1px solid rgba(15, 15, 15, 0.12);
+      display: flex;
+      justify-content: flex-end;
+    }
+    .t-pm__close {
+      padding: 8px 20px;
+      border-radius: 10px;
+      border: 1px solid rgba(15, 15, 15, 0.22);
+      background: #FFFFFF;
+      color: #0F0F0F;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .t-pm__close:hover {
+      background: #C8102E;
+      color: #F5F1EA;
+      border-color: #C8102E;
+    }
+
+    /* Limited Offer Banner */
+    .t-lim-offer {
+      margin: 0 0 18px;
+      background: linear-gradient(135deg, #F5F1EA 0%, #FFFFFF 55%, #EBE4D8 100%);
+      border: 1.5px solid rgba(200, 16, 46, 0.3);
+      border-radius: 16px;
+      padding: 14px 18px;
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 14px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+      overflow: hidden;
+      position: relative;
+    }
+    .t-lim-offer__left {
+      display: flex;
+      align-items: center;
+      gap: 0;
+    }
+    .t-lim-offer__watch {
+      width: 62px;
+      height: 66px;
+      flex-shrink: 0;
+      position: relative;
+      z-index: 2;
+      filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.16));
+    }
+    .t-lim-offer__tags {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-left: -8px;
+      z-index: 1;
+    }
+    .t-lim-offer__tag1 {
+      background: #C8102E;
+      color: #F5F1EA;
+      font-size: 13.5px;
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: 0.6px;
+      padding: 4px 14px 4px 16px;
+      border-radius: 6px;
+      transform: rotate(-4deg);
+      line-height: 1.15;
+      white-space: nowrap;
+      box-shadow: 0 3px 8px rgba(200, 16, 46, 0.3);
+    }
+    .t-lim-offer__tag2 {
+      background: #0F0F0F;
+      color: #F5F1EA;
+      font-size: 13.5px;
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: 0.7px;
+      padding: 4px 16px;
+      border-radius: 6px;
+      transform: rotate(-4deg);
+      line-height: 1.15;
+      width: fit-content;
+      white-space: nowrap;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.22);
+    }
+    .t-lim-offer__right {
+      text-align: center;
+      min-width: 0;
+      padding: 0 4px;
+    }
+    .t-lim-offer__top {
+      font-size: 14.5px;
+      font-weight: 900;
+      color: #0F0F0F;
+      letter-spacing: 0.5px;
+      line-height: 1.1;
+    }
+    .t-lim-offer__sub {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      font-size: 10.5px;
+      font-weight: 800;
+      color: #3E3A35;
+      letter-spacing: 0.6px;
+      margin: 2px 0 3px;
+    }
+    .t-lim-offer__sub::before,
+    .t-lim-offer__sub::after {
+      content: "";
+      height: 1.5px;
+      width: 22px;
+      background: #C8102E;
+      opacity: 0.7;
+    }
+    .t-lim-offer__big {
+      display: inline-block;
+      font-size: clamp(27px, 3.8vw, 35px);
+      font-weight: 900;
+      color: #C8102E;
+      line-height: 1;
+      letter-spacing: 0.2px;
+    }
+    .t-lim-offer__big sup {
+      font-size: 13px;
+      color: #0F0F0F;
+      vertical-align: super;
+    }
+    .t-lim-offer__bot {
+      margin-top: 5px;
+      display: inline-block;
+      border: 1.2px dashed rgba(15, 15, 15, 0.45);
+      border-radius: 999px;
+      padding: 2.5px 14px;
+      font-size: 10px;
+      font-weight: 800;
+      color: #0F0F0F;
+      letter-spacing: 0.6px;
+    }
+    .t-lim-offer__art {
+      width: 118px;
+      height: 88px;
+      flex-shrink: 0;
+    }
+    @media (max-width: 520px) {
+      .t-lim-offer {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 14px 12px;
+      }
+      .t-lim-offer__left,
+      .t-lim-offer__art {
+        margin: 0 auto;
+      }
+    }
+
+    /* Doctor / Expert Section */
+    .t-doc {
+      background-color: #0F0F0F;
+      color: #F5F1EA;
+      padding: 56px 20px;
+      border-top: 1px solid rgba(245, 241, 234, 0.1);
+      border-bottom: 1px solid rgba(245, 241, 234, 0.1);
+    }
+    .t-doc__grid {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+      gap: 42px;
+      align-items: center;
+    }
+    .t-doc__text .t-eyebrow {
+      margin-bottom: 14px;
+    }
+    .t-doc__text h2 {
+      margin: 0 0 16px;
+      font-size: clamp(26px, 3.4vw, 38px);
+      font-weight: 800;
+      line-height: 1.25;
+      color: #F5F1EA;
+    }
+    .t-doc__text p {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.75;
+      color: rgba(245, 241, 234, 0.86);
+    }
+    .t-doc__frame {
+      background: #F5F1EA;
+      padding: 16px;
+      border-radius: 22px;
+      border: 2px dashed rgba(200, 16, 46, 0.4);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+    }
+    .t-doc__frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 14px;
+      object-fit: cover;
+    }
+    @media (max-width: 860px) {
+      .t-doc {
+        padding: 40px 16px;
+      }
+      .t-doc__grid {
+        grid-template-columns: 1fr;
+        gap: 26px;
+      }
+    }
+
+    /* Hero Slide Counter Pager (< 1/4 >) */
+    .t-pdp__pager {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 26px;
+      margin-top: 14px;
+      padding: 4px 0;
+    }
+    .t-pdp__pager-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid rgba(245, 241, 234, 0.2);
+      background: transparent;
+      color: #F5F1EA;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s, color 0.15s;
+    }
+    .t-pdp__pager-btn:hover {
+      background: #C8102E;
+      border-color: #C8102E;
+      color: #F5F1EA;
+    }
+    .t-pdp__pager-count {
+      font-size: 14.5px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #F5F1EA;
+      min-width: 36px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <a class="visually-hidden" href="#MainContent">मुख्य सामग्री पर जाएं</a>
+
+  <!-- Announcement Bar -->
+  <div class="t-ann" role="region" aria-label="घोषणा">
+    <a href="#MainContent">
+      <span>Ayurvedic - Herbal Formula • <span class="t-ann__hl">5 पारंपरिक जड़ी-बूटियों का संयोजन</span></span>
+      <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true">
+        <path fill-rule="evenodd" clip-rule="evenodd"
+          d="M8.537.808a.5.5 0 01.817-.162l4 4a.5.5 0 010 .708l-4 4a.5.5 0 11-.708-.708L11.793 5.5H1a.5.5 0 010-1h10.793L8.646 1.354a.5.5 0 01-.109-.546z"
+          fill="currentColor" />
+      </svg>
+    </a>
+  </div>
+
+  <main id="MainContent" role="main" tabindex="-1">
+
+    <!-- Product Hero Section -->
+    <section class="t-pdp" data-pdp="main">
+      <div class="t-pdp__grid">
+        <!-- Media Gallery -->
+        <div class="t-pdp__media">
+          <div class="t-pdp__stage">
+            <button type="button" class="t-stage-nav t-stage-nav--prev" data-stage-prev
+              aria-label="पिछली तस्वीर">&#8249;</button>
+            <button type="button" class="t-stage-nav t-stage-nav--next" data-stage-next
+              aria-label="अगली तस्वीर">&#8250;</button>
+
+            <div class="t-pdp__main" data-main>
+              <div class="t-pdp__slide t-pdp__slide--contain" data-zoom data-full="images/mirgi-mukti-bottle.avif">
+                <img src="images/mirgi-mukti-bottle.avif" alt="Mirgi Mukti हर्बल सप्लीमेंट बोतल" width="1000" height="1000"
+                  decoding="async" fetchpriority="high">
+              </div>
+              <div class="t-pdp__slide t-pdp__slide--contain" data-zoom data-full="images/1.2.png">
+                <img src="images/1.2.png" alt="Mirgi Mukti उत्पाद दृश्य 2" width="1000" height="1000"
+                  decoding="async" loading="lazy">
+              </div>
+              <div class="t-pdp__slide t-pdp__slide--contain" data-zoom data-full="images/1.3.png">
+                <img src="images/1.3.png" alt="Mirgi Mukti उत्पाद दृश्य 3" width="1000" height="1000"
+                  decoding="async" loading="lazy">
+              </div>
+              <div class="t-pdp__slide t-pdp__slide--contain" data-zoom data-full="images/1.4.png">
+                <img src="images/1.4.png" alt="Mirgi Mukti उत्पाद दृश्य 4" width="1000" height="1000"
+                  decoding="async" loading="lazy">
+              </div>
+            </div>
+          </div>
+
+          <div class="t-pdp__pager" aria-label="स्लाइड नेविगेशन">
+            <button type="button" class="t-pdp__pager-btn" data-pager-prev aria-label="पिछली तस्वीर">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <span class="t-pdp__pager-count" data-pager-count>1/4</span>
+            <button type="button" class="t-pdp__pager-btn" data-pager-next aria-label="अगली तस्वीर">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Product Details -->
+        <div class="t-pdp__info" id="buy-box">
+          <h1 class="t-pdp__title">मिर्गी और नसों की कमजोरी से राहत की एक नई शुरुआत।</h1>
+
+          <p class="t-pdp__rate" data-rev-jump role="link" tabindex="0" title="ग्राहक समीक्षाएं देखें">
+            <span class="t-pdp__stars">★★★★★</span>
+            <b>4.8</b>
+            <span>7K+ ग्राहक समीक्षाएं</span>
+          </p>
+
+          <div class="t-pdp__chips">
+            <b>मुख्य लाभ:</b>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>नसों की मजबूती</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>5 पारंपरिक जड़ी-बूटियां</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+                <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" />
+                <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4" />
+              </svg>मानसिक शांति और संतुलन</span>
+          </div>
+
+          <p class="t-pdp__blurb">
+            Mirgi Mukti एक खास Ayurvedic Herbal Supplement है, जिसे 5 पारंपरिक जड़ी-बूटियों के combination से तैयार किया
+            गया है। इसमें मौजूद Brahmi, Shankhpushpi, Vacha, Jatamansi और Ashwagandha जैसी जड़ी-बूटियां दिमाग की सेहत,
+            Nervous System की मजबूती, तनाव कम करने और दैनिक मानसिक संतुलन को support करने में मदद करती हैं।
+          </p>
+
+          <div class="t-pdp__trust">
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+              5 पारंपरिक जड़ी-बूटियां
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="6" width="20" height="12" rx="2" />
+                <circle cx="16" cy="12" r="1.5" fill="currentColor" />
+                <path d="M6 10h4" />
+              </svg>
+              कैश ऑन डिलीवरी (COD) उपलब्ध
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                <path d="M3.22 12H9.5l1.5-2 2 4.5 1.5-2.5H20.8" />
+              </svg>
+              दैनिक स्वास्थ्य सपोर्ट
+            </span>
+          </div>
+
+          <div class="t-lim-offer" role="note" aria-label="Limited Offer: Pay Now and Get Flat 10% Off">
+            <div class="t-lim-offer__left">
+              <svg class="t-lim-offer__watch" viewBox="0 0 64 68" fill="none" aria-hidden="true">
+                <rect x="27" y="2" width="10" height="5" rx="1.5" fill="#0F0F0F" />
+                <rect x="30" y="7" width="4" height="4" fill="#0F0F0F" />
+                <path d="M49 14l4-4 3 3-4 4" fill="#0F0F0F" />
+                <circle cx="32" cy="39" r="24" fill="#FFFFFF" stroke="#0F0F0F" stroke-width="4" />
+                <path d="M32 39 L32 18 A21 21 0 0 1 49 26 Z" fill="#C8102E" />
+                <line x1="32" y1="39" x2="45" y2="29" stroke="#0F0F0F" stroke-width="2.5" stroke-linecap="round" />
+                <circle cx="32" cy="39" r="3" fill="#0F0F0F" />
+                <line x1="32" y1="18" x2="32" y2="21" stroke="#0F0F0F" stroke-width="1.8" />
+                <line x1="32" y1="57" x2="32" y2="60" stroke="#0F0F0F" stroke-width="1.8" />
+                <line x1="11" y1="39" x2="14" y2="39" stroke="#0F0F0F" stroke-width="1.8" />
+                <line x1="50" y1="39" x2="53" y2="39" stroke="#0F0F0F" stroke-width="1.8" />
+              </svg>
+              <div class="t-lim-offer__tags">
+                <span class="t-lim-offer__tag1">LIMITED</span>
+                <span class="t-lim-offer__tag2">OFFER</span>
+              </div>
+            </div>
+            <div class="t-lim-offer__right">
+              <div class="t-lim-offer__sub">GET FLAT</div>
+              <div class="t-lim-offer__big">10% OFF<sup>*</sup></div>
+              <div><span class="t-lim-offer__bot">ON EVERY ORDER</span></div>
+            </div>
+            <svg class="t-lim-offer__art" viewBox="0 0 120 92" fill="none" aria-hidden="true">
+              <!-- Card -->
+              <g transform="rotate(-12 18 68)">
+                <rect x="6" y="54" width="32" height="22" rx="3.5" fill="#0F0F0F" />
+                <rect x="10" y="59" width="6" height="4.5" rx="1" fill="#F5F1EA" opacity="0.85" />
+                <line x1="10" y1="69" x2="28" y2="69" stroke="#F5F1EA" stroke-width="1.5" opacity="0.55" />
+              </g>
+              <!-- Phone -->
+              <rect x="38" y="8" width="38" height="72" rx="6" fill="#0F0F0F" />
+              <rect x="41" y="12" width="32" height="64" rx="4" fill="#C8102E" />
+              <text x="57" y="25" text-anchor="middle" fill="#F5F1EA" font-size="5.5" font-weight="700">Payment</text>
+              <text x="57" y="32" text-anchor="middle" fill="#F5F1EA" font-size="5.5" font-weight="700">Successful</text>
+              <circle cx="57" cy="46" r="8" fill="#F5F1EA" />
+              <polyline points="53,46 56,49 62,43" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+              <rect x="47" y="59" width="20" height="7" rx="2" fill="#F5F1EA" />
+              <text x="57" y="64" text-anchor="middle" fill="#0F0F0F" font-size="4.3" font-weight="800">Thank You</text>
+              <!-- Mini Cart -->
+              <path d="M82 48h26l-3 18H85z" fill="none" stroke="#0F0F0F" stroke-width="2" stroke-linejoin="round" />
+              <rect x="86" y="50" width="14" height="12" rx="1.5" fill="#F5F1EA" stroke="#0F0F0F" stroke-width="1.2" />
+              <path d="M108 48l4-8h5" stroke="#C8102E" stroke-width="2.2" stroke-linecap="round" />
+              <circle cx="88" cy="72" r="3" fill="#0F0F0F" />
+              <circle cx="102" cy="72" r="3" fill="#0F0F0F" />
+            </svg>
+          </div>
+
+          <form class="t-pdp__form" onsubmit="return false;" data-form>
+            <input type="hidden" name="quantity" value="1">
+            <div class="t-pdp__buy">
+              <div class="t-pdp__btns">
+                <div class="t-btn-wrap">
+                  <button type="button" id="gokwik-buy-now">
+                    <span>अभी ऑर्डर करें</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <p class="t-pdp__err" data-err hidden></p>
+          </form>
+
+          <ul class="t-pdp__pts">
+            <li>दिमाग और नसों की मजबूती</li>
+            <li>तनाव व घबराहट में राहत</li>
+            <li>शांत नींद और मानसिक संतुलन</li>
+            <li>शुद्ध आयुर्वेदिक दैनिक सपोर्ट</li>
+          </ul>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Section -->
+    <section class="t-about2" id="why">
+      <div class="t-about2__hero">
+        <img src="images/why-bg.jpg" alt="" width="1600" height="900" loading="lazy" class="t-about2__bg"
+          decoding="async">
+        <div class="t-about2__content">
+          <div class="t-about2__head">
+            <span class="t-eyebrow">अपनी परेशानियों को समझें</span>
+            <h2>मिर्गी और नसों से जुड़ी आम चुनौतियां</h2>
+          </div>
+
+          <div class="t-about2__cards">
+            <div class="t-about2__card">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 22V10" />
+                <path d="M12 10C12 5 8 3 3 3c0 5 2 7 9 7z" />
+                <path d="M12 14c0-4 3-6 9-6 0 5-2 6-9 6z" />
+              </svg>
+              <h3>1. अचानक झटके या कमजोरी</h3>
+              <p>बार-बार होने वाले दौरे, चक्कर आना या शरीर में अचानक कमजोरी महसूस होना।</p>
+            </div>
+            <div class="t-about2__card">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 3h6M10 3v6L4.5 19a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9V3" />
+                <path d="M7.5 15h9" />
+              </svg>
+              <h3>2. नसों में कमजोरी और थकान</h3>
+              <p>मस्तिष्क और तंत्रिका तंत्र में कमजोरी, सिर भारी रहना और ऊर्जा की कमी।</p>
+            </div>
+            <div class="t-about2__card">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z" />
+              </svg>
+              <h3>3. तनाव, डर और घबराहट</h3>
+              <p>लगातार मानसिक तनाव, बेचैनी, चिड़चिड़ापन और ठीक से नींद न आना।</p>
+            </div>
+            <div class="t-about2__card">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+              <h3>4. दैनिक जीवन में बाधा</h3>
+              <p>ध्यान केंद्रित करने में कठिनाई और रोज़मर्रा के कामों में आत्मविश्वास की कमी।</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Simple Steps -->
+    <section class="t-steps2" id="steps">
+      <div class="t-steps2__wrap">
+        <div class="t-steps2__head">
+          <span class="t-eyebrow">Mirgi Mukti कैसे काम करता है?</span>
+          <h2>स्वस्थ दिमाग और नसों के लिए 4 आसान कदम</h2>
+        </div>
+
+        <div class="t-steps2__list">
+          <article class="t-steps2__card">
+            <div class="t-steps2__media">
+              <img src="images/4.1.jpg" alt="प्राकृतिक हर्बल पोषण" width="800" height="800" loading="lazy">
+            </div>
+            <div class="t-steps2__body">
+              <div class="t-steps2__row"><span class="t-steps2__pill"><i></i>STEP 01</span><span
+                  class="t-steps2__line"></span></div>
+              <h3>Nervous System Support</h3>
+              <p>दिमाग और नसों को प्राकृतिक आयुर्वेदिक पोषण। तंत्रिका तंत्र को शांत और मजबूत बनाए रखने में सहायक।</p>
+            </div>
+          </article>
+
+          <article class="t-steps2__card">
+            <div class="t-steps2__media">
+              <img src="images/step2-calm.jpg" alt="मानसिक शांति और तनाव में राहत" width="800" height="800"
+                loading="lazy">
+            </div>
+            <div class="t-steps2__body">
+              <div class="t-steps2__row"><span class="t-steps2__pill"><i></i>STEP 02</span><span
+                  class="t-steps2__line"></span></div>
+              <h3>Mind Calm &amp; Stress Relief</h3>
+              <p>Stress, घबराहट और Overthinking को कम करने में मदद। मन को शांत रखने और गहरी नींद में सहायक।</p>
+            </div>
+          </article>
+
+          <article class="t-steps2__card">
+            <div class="t-steps2__media">
+              <img src="images/step3-brain.jpg" alt="मस्तिष्क और याददाश्त सपोर्ट" width="800" height="800" loading="lazy"
+                style="object-fit: cover; object-position: top center; background: #FFFFFF;">
+            </div>
+            <div class="t-steps2__body">
+              <div class="t-steps2__row"><span class="t-steps2__pill"><i></i>STEP 03</span><span
+                  class="t-steps2__line"></span></div>
+              <h3>Brain &amp; Focus Nourishment</h3>
+              <p>Memory और Concentration को support करने में मदद। मस्तिष्क की कार्यक्षमता और ताज़गी बनाए रखने में सहायक।
+              </p>
+            </div>
+          </article>
+
+          <article class="t-steps2__card">
+            <div class="t-steps2__media">
+              <img src="images/Daily Balance & Confidence.avif" alt="दैनिक स्वास्थ्य और संतुलन" width="800" height="800"
+                loading="lazy">
+            </div>
+            <div class="t-steps2__body">
+              <div class="t-steps2__row"><span class="t-steps2__pill"><i></i>STEP 04</span><span
+                  class="t-steps2__line"></span></div>
+              <h3>Daily Balance &amp; Confidence</h3>
+              <p>नियमित सेवन से दैनिक दिनचर्या में स्थिरता, बेहतर ऊर्जा और पूरे आत्मविश्वास के साथ जीवन जीने में सपोर्ट।
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ingredients Carousel -->
+    <section class="t-ingc" id="ingredients">
+      <div class="t-wrap">
+        <div class="t-ingc__eyebrow"><span>प्रकृति की 5 खास Ingredients</span></div>
+        <h2 class="t-ingc__h">5 जड़ी-बूटियों से बना खास आयुर्वेदिक मिश्रण</h2>
+
+        <div class="t-ingc__track" data-track>
+          <article class="t-ingc__card">
+            <div class="t-ingc__img"><img src="images/brahmi.avif" alt="Brahmi" loading="lazy"></div>
+            <div class="t-ingc__body">
+              <h3>1. Brahmi</h3>
+              <p>दिमाग को शांत रखने, याददाश्त बढ़ाने और नसों की कमजोरी दूर करने में मदद करती है।</p>
+            </div>
+          </article>
+          <article class="t-ingc__card">
+            <div class="t-ingc__img"><img src="images/shankhpushpi.avif" alt="Shankhpushpi" loading="lazy"></div>
+            <div class="t-ingc__body">
+              <h3>2. Shankhpushpi</h3>
+              <p>मन को शांत, तनाव मुक्त और मस्तिष्क को तरोताज़ा रखने में सहायक प्रसिद्ध मेध्य रसायन।</p>
+            </div>
+          </article>
+          <article class="t-ingc__card">
+            <div class="t-ingc__img"><img src="images/vacha.avif" alt="Vacha" loading="lazy"></div>
+            <div class="t-ingc__body">
+              <h3>3. Vacha</h3>
+              <p>दिमाग की सक्रियता, नसों के संतुलन और मानसिक स्पष्टता के लिए उपयोगी आयुर्वेदिक औषधि।</p>
+            </div>
+          </article>
+          <article class="t-ingc__card">
+            <div class="t-ingc__img"><img src="images/jatamansi.avif" alt="Jatamansi" loading="lazy"></div>
+            <div class="t-ingc__body">
+              <h3>4. Jatamansi</h3>
+              <p>तंत्रिका तंत्र को शांत रखने, बेचैनी कम करने और गहरी नींद के लिए पारंपरिक जड़ी-बूटी।</p>
+            </div>
+          </article>
+          <article class="t-ingc__card">
+            <div class="t-ingc__img"><img src="images/ashwagandha.avif" alt="Ashwagandha" loading="lazy"></div>
+            <div class="t-ingc__body">
+              <h3>5. Ashwagandha</h3>
+              <p>तनाव और घबराहट कम करने, नसों को मजबूत बनाने और शरीर में ऊर्जा बनाए रखने में सहायक।</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="t-ingc__nav">
+          <div class="t-ingc__dots" data-dots></div>
+          <div class="t-ingc__btns">
+            <button type="button" data-prev aria-label="पिछला">&#8249;</button>
+            <button type="button" data-next aria-label="अगला">&#8250;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="t-sec t-stats">
+      <div class="t-wrap">
+        <h2 class="t-h2">Mirgi Mukti क्यों चुनें? — 5 जड़ी-बूटियों का खास मेल</h2>
+        <div class="t-stats__grid">
+          <div class="t-stats__tile">
+            <img src="images/5.1.png" alt="5 पारंपरिक जड़ी-बूटियां" loading="lazy">
+          </div>
+          <div class="t-stats__card t-stats__card--1">
+            <b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>5 जड़ी-बूटियां</b>
+            <p>5 खास आयुर्वेदिक जड़ी-बूटियों से तैयार।</p>
+          </div>
+          <div class="t-stats__card t-stats__card--2">
+            <b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+                <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" />
+                <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4" />
+              </svg>दिमाग और नसों की सेहत</b>
+            <p>तंत्रिका तंत्र की मजबूती और मन की शांति में मददगार।</p>
+          </div>
+          <div class="t-stats__card t-stats__card--3">
+            <b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 20h10" />
+                <path d="M10 20c5.5-2.5.8-6.4 3-10" />
+                <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z" />
+                <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z" />
+              </svg>शुद्ध आयुर्वेदिक</b>
+            <p>प्राकृतिक और पारंपरिक आयुर्वेद से बना सुरक्षित फॉर्मूला।</p>
+          </div>
+          <div class="t-stats__card t-stats__card--4">
+            <b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2" />
+                <path d="M12 20v2" />
+                <path d="m4.93 4.93 1.41 1.41" />
+                <path d="m17.66 17.66 1.41 1.41" />
+                <path d="M2 12h2" />
+                <path d="M20 12h2" />
+                <path d="m6.34 17.66-1.41 1.41" />
+                <path d="m19.07 4.93-1.41 1.41" />
+              </svg>रोज़ाना इस्तेमाल</b>
+            <p>आपकी रोज़ की सेहत और दिनचर्या के लिए आसान।</p>
+          </div>
+          <div class="t-stats__tile">
+            <img src="images/stats-daily.jpg" alt="रोज़ाना आयुर्वेदिक स्वास्थ्य दिनचर्या" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctor / Expert Section -->
+    <section class="t-doc" id="expert">
+      <div class="t-doc__grid">
+        <div class="t-doc__text">
+          <span class="t-eyebrow">Our Expert • डॉक्टर की सलाह</span>
+          <h2>डॉक्टर Mirgi Mukti के बारे में क्या कहते हैं?</h2>
+          <p>
+            Mirgi Mukti Capsule का नियमित सेवन दिमाग और तंत्रिका तंत्र को प्राकृतिक support देने में मदद करता है। इसमें
+            मौजूद Brahmi, Shankhpushpi, Vacha, Jatamansi और Ashwagandha जैसी 5 पारंपरिक जड़ी-बूटियां नसों को शांत
+            रखने, तनाव कम करने और मानसिक संतुलन बनाए रखने में सहायक हैं। सही दिनचर्या और नियमित सेवन के साथ बेहतर
+            परिणाम पाने में मदद मिल सकती है।
+          </p>
+        </div>
+        <div class="t-doc__frame">
+          <img src="images/doc.png" alt="डॉक्टर की सलाह - Mirgi Mukti" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="t-sec t-compare">
+      <div class="t-wrap">
+        <h2 class="t-h2">जानिए Mirgi Mukti की खास बातें</h2>
+        <div class="t-compare__table" role="table">
+          <div class="t-compare__row t-compare__row--head" role="row">
+            <span role="columnheader">Health Aspect</span>
+            <span role="columnheader" class="t-compare__us">Mirgi Mukti</span>
+            <span role="columnheader" class="t-compare__them">Other Products</span>
+          </div>
+          <div class="t-compare__row" role="row">
+            <span role="cell">दिमाग और नसों की मजबूती</span>
+            <span role="cell" class="t-compare__us" style="display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:700;"><i aria-label="हाँ">✓</i> Yes</span>
+            <span role="cell" class="t-compare__them">No</span>
+          </div>
+          <div class="t-compare__row" role="row">
+            <span role="cell">तनाव, डर और घबराहट में राहत</span>
+            <span role="cell" class="t-compare__us" style="display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:700;"><i aria-label="हाँ">✓</i> Yes</span>
+            <span role="cell" class="t-compare__them">No</span>
+          </div>
+          <div class="t-compare__row" role="row">
+            <span role="cell">5 शुद्ध पारंपरिक जड़ी-बूटियां</span>
+            <span role="cell" class="t-compare__us" style="display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:700;"><i aria-label="हाँ">✓</i> Yes</span>
+            <span role="cell" class="t-compare__them">No</span>
+          </div>
+          <div class="t-compare__row" role="row">
+            <span role="cell">मन की शांति और रोज़ की सेहत</span>
+            <span role="cell" class="t-compare__us" style="display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:700;"><i aria-label="हाँ">✓</i> Yes</span>
+            <span role="cell" class="t-compare__them">No</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section class="t-sec" id="order-form">
+      <div class="t-wrap">
+        <div class="t-order-card">
+          <div class="t-order-card__head">
+            <span class="t-eyebrow">Cash on Delivery (COD) Available</span>
+            <h2 class="t-h2">अभी अपना ऑर्डर बुक करें</h2>
+          </div>
+          <form class="t-order-form" id="cod-order-form" autocomplete="off">
+            <div class="t-order-field">
+              <label for="order-name">पूरा नाम (Name)</label>
+              <input type="text" id="order-name" name="name" placeholder="अपना नाम लिखें" required autocomplete="off"
+                pattern="^[A-Za-z\u0900-\u097F\s]+$" title="कृपया केवल अक्षर (letters) ही लिखें">
+            </div>
+            <div class="t-order-field">
+              <label for="order-contact">मोबाइल नंबर (Contact)</label>
+              <input type="tel" id="order-contact" name="contact" placeholder="10 अंकों का मोबाइल नंबर लिखें"
+                inputmode="numeric" maxlength="10" pattern="^[6-9][0-9]{9}$"
+                title="कृपया 6, 7, 8 या 9 से शुरू होने वाला 10 अंकों का मोबाइल नंबर लिखें" required autocomplete="off">
+            </div>
+            <button type="submit" class="t-order-submit">
+              <span>Order Now</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </button>
+            <p class="t-order-success" id="order-form-msg" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="t-jdgm" id="reviews">
+      <div class="t-jdgm__wrap">
+        <h2 class="t-jdgm__h">ग्राहकों की समीक्षाएं</h2>
+
+        <div class="t-rev-summary">
+          <div class="t-rev-score">
+            <div class="t-rev-score__num">4.77</div>
+            <div class="t-rev-score__stars" aria-label="औसत रेटिंग 4.77 स्टार">★★★★★</div>
+            <div class="t-rev-score__count">7,000+ सत्यापित समीक्षाओं पर आधारित</div>
+          </div>
+          <div class="t-hist">
+            <div class="t-hist__row">
+              <span>5 स्टार</span>
+              <div class="t-hist__bar">
+                <div class="t-hist__fill" style="width:79%"></div>
+              </div>
+              <span>5,530</span>
+            </div>
+            <div class="t-hist__row">
+              <span>4 स्टार</span>
+              <div class="t-hist__bar">
+                <div class="t-hist__fill" style="width:19%"></div>
+              </div>
+              <span>1,330</span>
+            </div>
+            <div class="t-hist__row">
+              <span>3 स्टार</span>
+              <div class="t-hist__bar">
+                <div class="t-hist__fill" style="width:2%"></div>
+              </div>
+              <span>140</span>
+            </div>
+            <div class="t-hist__row">
+              <span>2 स्टार</span>
+              <div class="t-hist__bar">
+                <div class="t-hist__fill" style="width:0%"></div>
+              </div>
+              <span>0</span>
+            </div>
+            <div class="t-hist__row">
+              <span>1 स्टार</span>
+              <div class="t-hist__bar">
+                <div class="t-hist__fill" style="width:0%"></div>
+              </div>
+              <span>0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="t-rev-grid">
+          <article class="t-rev-card">
+            <div class="t-rev-card__top">
+              <div class="t-rev-card__user">
+                <span class="t-rev-card__avatar"><img src="images/r1.1.jpg" alt="राजेश शर्मा" loading="lazy"></span>
+                <div>
+                  <div class="t-rev-card__name">राजेश शर्मा</div>
+                  <span class="t-rev-card__badge">✓ सत्यापित खरीदार</span>
+                </div>
+              </div>
+              <div class="t-rev-card__stars">★★★★★</div>
+            </div>
+            <strong class="t-rev-card__title">नसों की कमजोरी और मन की शांति के लिए बेहतरीन!</strong>
+            <p class="t-rev-card__body">मैंने अपने भाई के लिए Mirgi Mukti मंगाया था। कुछ हफ्तों के नियमित सेवन के बाद
+              उनकी घबराहट और चक्कर आने की समस्या में काफी आराम मिला है। अब वे पहले से ज़्यादा शांत और आत्मविश्वास के
+              साथ रहते हैं।</p>
+            <div class="t-rev-card__photo">
+              <img src="images/rev-1.jpg" alt="Mirgi Mukti ग्राहक समीक्षा फोटो 1" loading="lazy">
+            </div>
+            <div class="t-rev-card__date">14 नवंबर 2026</div>
+          </article>
+
+          <article class="t-rev-card">
+            <div class="t-rev-card__top">
+              <div class="t-rev-card__user">
+                <span class="t-rev-card__avatar"><img src="images/r2.2.jpg" alt="विवेक वर्मा" loading="lazy"></span>
+                <div>
+                  <div class="t-rev-card__name">विवेक वर्मा</div>
+                  <span class="t-rev-card__badge">✓ सत्यापित खरीदार</span>
+                </div>
+              </div>
+              <div class="t-rev-card__stars">★★★★★</div>
+            </div>
+            <strong class="t-rev-card__title">दूसरी बार ऑर्डर किया है, बहुत अच्छा असर दिखा!</strong>
+            <p class="t-rev-card__body">मुझे नसों की कमजोरी, चक्कर और घबराहट की काफी परेशानी रहती थी। Mirgi Mukti की पहली
+              बोतल नियमित रूप से लेने के बाद मन काफी शांत रहने लगा और शरीर में नई ऊर्जा महसूस हुई, इसलिए अब दूसरी बार
+              मंगाया है।</p>
+            <div class="t-rev-card__photo">
+              <img src="images/rev-2.jpg" alt="Mirgi Mukti ग्राहक समीक्षा फोटो 2" loading="lazy" style="object-position: top center;">
+            </div>
+            <div class="t-rev-card__date">25 नवंबर 2026</div>
+          </article>
+
+          <article class="t-rev-card">
+            <div class="t-rev-card__top">
+              <div class="t-rev-card__user">
+                <span class="t-rev-card__avatar"><img src="images/r4.4.jpg" alt="सुनीता देवी" loading="lazy"></span>
+                <div>
+                  <div class="t-rev-card__name">सुनीता देवी</div>
+                  <span class="t-rev-card__badge">✓ सत्यापित खरीदार</span>
+                </div>
+              </div>
+              <div class="t-rev-card__stars">★★★★★</div>
+            </div>
+            <strong class="t-rev-card__title">बेहद भरोसेमंद और शुद्ध आयुर्वेदिक फॉर्मूला</strong>
+            <p class="t-rev-card__body">दौरे आने के बाद पूरा दिन तेज सिरदर्द और कमजोरी रहती थी। Mirgi Mukti लेना शुरू
+              किया। न सिर्फ दौरे आना बंद हुए, बल्कि सिर का भारीपन और घबराहट भी दूर हो गई। अब रात को नींद भी बहुत अच्छी
+              आती है। 100% असरदार दवा है।</p>
+            <div class="t-rev-card__photo">
+              <img src="images/rev-3.jpg" alt="Mirgi Mukti ग्राहक समीक्षा फोटो 3" loading="lazy">
+            </div>
+            <div class="t-rev-card__date">02 दिसंबर 2026</div>
+          </article>
+
+          <article class="t-rev-card">
+            <div class="t-rev-card__top">
+              <div class="t-rev-card__user">
+                <span class="t-rev-card__avatar"><img src="images/r3.3.jpg" alt="अमित पटेल" loading="lazy"></span>
+                <div>
+                  <div class="t-rev-card__name">अमित पटेल</div>
+                  <span class="t-rev-card__badge">✓ सत्यापित खरीदार</span>
+                </div>
+              </div>
+              <div class="t-rev-card__stars">★★★★☆</div>
+            </div>
+            <strong class="t-rev-card__title">मन को शांत रखने और रोज़ की सेहत के लिए बढ़िया</strong>
+            <p class="t-rev-card__body">नियमित दिनचर्या में Mirgi Mukti शामिल करने के बाद मानसिक बेचैनी कम हुई है और
+              ध्यान लगाने में मदद मिली है। बिना किसी साइड इफेक्ट के रोज़ाना इस्तेमाल के लिए बहुत बढ़िया उत्पाद है।</p>
+            <div class="t-rev-card__photo">
+              <img src="images/rev-4.jpg" alt="Mirgi Mukti ग्राहक समीक्षा फोटो 4" loading="lazy">
+            </div>
+            <div class="t-rev-card__date">06 दिसंबर 2026</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="t-sec" id="faq">
+      <div class="t-wrap">
+        <div class="t-faq">
+          <p class="t-eyebrow">अक्सर पूछे जाने वाले सवाल</p>
+          <h2 class="t-h2">आज ही अपनी सेहत का ध्यान रखना शुरू करें!</h2>
+
+          <details open>
+            <summary>1. Mirgi Mukti क्या है?</summary>
+            <p>Mirgi Mukti एक आयुर्वेदिक हर्बल डाइटरी सप्लीमेंट है, जिसे 5 पारंपरिक जड़ी-बूटियों से तैयार किया गया है।
+              यह मस्तिष्क, नसों की मजबूती और तंत्रिका तंत्र के सामान्य स्वास्थ्य को सपोर्ट करने में सहायक है।</p>
+          </details>
+          <details>
+            <summary>2. इसका असर दिखने में कितना समय लगता है?</summary>
+            <p>अधिकतर लोग 7 से 10 दिनों में फर्क महसूस करने लगते हैं। बेहतर रिजल्ट्स के लिए कम से कम 30 से 60 दिन लगातार
+              इस्तेमाल करना सलाह दी जाती है।</p>
+          </details>
+          <details>
+            <summary>3. Mirgi Mukti में कौन-कौन सी जड़ी-बूटियां हैं?</summary>
+            <p>इसमें Brahmi, Shankhpushpi, Vacha, Jatamansi और Ashwagandha शामिल हैं।</p>
+          </details>
+          <details>
+            <summary>4. क्या Mirgi Mukti का सेवन रोज किया जा सकता है?</summary>
+            <p>हां, इसे प्रोडक्ट लेबल पर दिए गए निर्देशों के अनुसार अपनी दैनिक स्वास्थ्य दिनचर्या में शामिल किया जा सकता
+              है।</p>
+          </details>
+          <details>
+            <summary>5. क्या कैश ऑन डिलीवरी (COD) उपलब्ध है?</summary>
+            <p>हां, कैश ऑन डिलीवरी की सुविधा उपलब्ध है। आप ऊपर दिए गए फॉर्म से अपना ऑर्डर बुक कर सकते हैं और प्रोडक्ट
+              मिलने पर भुगतान कर सकते हैं।</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="t-footer" style="padding: 36px 20px;">
+    <div class="t-footer__in" style="max-width: 960px; margin: 0 auto; text-align: center;">
+      <div
+        style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 14px; margin: 0 0 18px; font-size: 13.5px; font-weight: 500;">
+        <a href="#privacy-policy" style="text-decoration: underline; text-underline-offset: 3px;">Privacy Policy</a>
+        <span style="opacity: 0.45;">|</span>
+        <a href="#terms-conditions" style="text-decoration: underline; text-underline-offset: 3px;">Terms &amp; Conditions</a>
+        <span style="opacity: 0.45;">|</span>
+        <a href="#shipping-policy" style="text-decoration: underline; text-underline-offset: 3px;">Shipping Policy</a>
+        <span style="opacity: 0.45;">|</span>
+        <a href="#cancellation-policy" style="text-decoration: underline; text-underline-offset: 3px;">Cancellation Policy</a>
+        <span style="opacity: 0.45;">|</span>
+        <a href="#legal-disclaimer" style="text-decoration: underline; text-underline-offset: 3px;">Legal Disclaimer</a>
+      </div>
+      <p style="margin: 0; font-size: 13.5px; line-height: 1.7; text-align: left; color: rgba(245, 241, 234, 0.78);">
+        <strong style="color: #C8102E;">Disclaimer</strong> – Mirgi Mukti Capsule is an Ayurvedic supplement. Results may vary from person to person. This product is not intended to diagnose, treat, cure, or prevent any disease. Please consult your doctor before use if you have any medical condition.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Sticky Bottom Bar -->
+  <div class="t-stky" id="t-stky" aria-hidden="true">
+    <div class="t-stky__in" style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
+      <div class="t-stky__p" style="display: flex; align-items: center; gap: 18px; flex-wrap: wrap;">
+        <span style="display: inline-flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 700; color: #F5F1EA;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="6" width="20" height="12" rx="2" />
+            <circle cx="12" cy="12" r="2" />
+            <path d="M6 12h.01M18 12h.01" />
+          </svg>
+          COD Available
+        </span>
+        <span style="display: inline-flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 700; color: #F5F1EA;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 17h4V5H2v12h3" />
+            <path d="M20 17h2v-3.34a4 4 0 0 0-1.17-2.83L19 9h-5" />
+            <path d="M14 17h1" />
+            <circle cx="7.5" cy="17.5" r="2.5" />
+            <circle cx="17.5" cy="17.5" r="2.5" />
+          </svg>
+          Free Delivery
+        </span>
+      </div>
+      <button type="button" class="t-stky__btn" data-stky-btn>Order Now</button>
+    </div>
+  </div>
+
+  <!-- Image Lightbox -->
+  <div class="t-lb" id="t-lb" hidden role="dialog" aria-modal="true" aria-label="इमेज व्यूअर">
+    <button class="t-lb__x" type="button" aria-label="बंद करें">&times;</button>
+    <button class="t-lb__p" type="button" aria-label="पिछला">&#8249;</button>
+    <img class="t-lb__img" alt="" decoding="async" loading="lazy">
+    <button class="t-lb__n" type="button" aria-label="अगला">&#8250;</button>
+  </div>
+
+  <!-- Policy Modal -->
+  <div class="t-pm" id="t-policy-modal" hidden role="dialog" aria-modal="true" aria-labelledby="t-pm-title">
+    <div class="t-pm__box">
+      <div class="t-pm__head">
+        <h3 class="t-pm__title" id="t-pm-title"></h3>
+        <button type="button" class="t-pm__x" data-pm-close aria-label="बंद करें">&times;</button>
+      </div>
+      <div class="t-pm__body" id="t-pm-body"></div>
+      <div class="t-pm__foot">
+        <button type="button" class="t-pm__close" data-pm-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    /* Lightbox */
+    (function () {
+      var lb = document.getElementById("t-lb");
+      if (!lb) return;
+      var slides = [].slice.call(document.querySelectorAll(".t-pdp [data-zoom]"));
+      if (!slides.length) return;
+      var img = lb.querySelector(".t-lb__img"), i = 0;
+
+      function show(n) {
+        i = (n + slides.length) % slides.length;
+        img.src = slides[i].getAttribute("data-full");
+        var a = slides[i].querySelector("img");
+        img.alt = a ? a.alt : "";
+      }
+      function open(n) {
+        show(n);
+        lb.hidden = false;
+        document.documentElement.classList.add("t-lb-on");
+      }
+      function close() {
+        lb.hidden = true;
+        document.documentElement.classList.remove("t-lb-on");
+      }
+
+      slides.forEach(function (s, n) {
+        s.addEventListener("click", function () { open(n); });
+      });
+      document.querySelectorAll(".t-rev-card__photo img").forEach(function (rImg) {
+        rImg.addEventListener("click", function () {
+          img.src = rImg.getAttribute("src");
+          img.alt = rImg.getAttribute("alt") || "";
+          lb.hidden = false;
+          document.documentElement.classList.add("t-lb-on");
+        });
+      });
+      lb.querySelector(".t-lb__x").onclick = close;
+      lb.querySelector(".t-lb__p").onclick = function () { show(i - 1); };
+      lb.querySelector(".t-lb__n").onclick = function () { show(i + 1); };
+      lb.addEventListener("click", function (e) { if (e.target === lb) close(); });
+      document.addEventListener("keydown", function (e) {
+        if (lb.hidden) return;
+        if (e.key === "Escape") close();
+        if (e.key === "ArrowLeft") show(i - 1);
+        if (e.key === "ArrowRight") show(i + 1);
+      });
+    })();
+
+    /* PDP Gallery, Quantity, Buy Now & COD Form */
+    (function () {
+      var root = document.querySelector('[data-pdp="main"]');
+      if (!root) return;
+      var form = root.querySelector('[data-form]');
+      var main = root.querySelector('[data-main]');
+      var slidesList = root.querySelectorAll('.t-pdp__slide');
+      var prevBtn = root.querySelector('[data-stage-prev]');
+      var nextBtn = root.querySelector('[data-stage-next]');
+      var pagerPrev = root.querySelector('[data-pager-prev]');
+      var pagerNext = root.querySelector('[data-pager-next]');
+      var pagerCount = root.querySelector('[data-pager-count]');
+      var totalSlides = slidesList.length || 4;
+
+      function updateCounter(idx) {
+        if (pagerCount) {
+          pagerCount.textContent = (idx + 1) + '/' + totalSlides;
+        }
+      }
+
+      function goToSlide(idx) {
+        var target = (idx + totalSlides) % totalSlides;
+        updateCounter(target);
+        main.scrollTo({ left: target * main.clientWidth, behavior: 'smooth' });
+      }
+
+      function currentIndex() {
+        return Math.round(main.scrollLeft / Math.max(1, main.clientWidth));
+      }
+
+      if (prevBtn) prevBtn.addEventListener('click', function () { goToSlide(currentIndex() - 1); });
+      if (nextBtn) nextBtn.addEventListener('click', function () { goToSlide(currentIndex() + 1); });
+      if (pagerPrev) pagerPrev.addEventListener('click', function () { goToSlide(currentIndex() - 1); });
+      if (pagerNext) pagerNext.addEventListener('click', function () { goToSlide(currentIndex() + 1); });
+
+      main.addEventListener('scroll', function () {
+        updateCounter(currentIndex());
+      }, { passive: true });
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+        });
+      }
+
+      var buyBtn = document.getElementById('gokwik-buy-now');
+      if (buyBtn) {
+        buyBtn.addEventListener('click', function () {
+          var orderSection = document.getElementById('order-form');
+          if (orderSection) {
+            orderSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            var nameInput = document.getElementById('order-name');
+            if (nameInput) {
+              setTimeout(function () { nameInput.focus({ preventScroll: true }); }, 400);
+            }
+          }
+        });
+      }
+
+      var codForm = document.getElementById('cod-order-form');
+      var codMsg = document.getElementById('order-form-msg');
+      var nameInput = document.getElementById('order-name');
+      var contactInput = document.getElementById('order-contact');
+
+      if (nameInput) {
+        nameInput.addEventListener('input', function () {
+          // Allow only English/Hindi letters and spaces
+          var cleaned = this.value.replace(/[^A-Za-z\u0900-\u097F\s]/g, '').replace(/\s{2,}/g, ' ');
+          if (this.value !== cleaned) this.value = cleaned;
+          this.setCustomValidity('');
+        });
+      }
+
+      if (contactInput) {
+        contactInput.addEventListener('input', function () {
+          // Keep digits only, must start with 6-9, max 10 digits
+          var digits = this.value.replace(/\D/g, '');
+          while (digits.length > 0 && !/^[6-9]/.test(digits)) {
+            digits = digits.slice(1);
+          }
+          digits = digits.slice(0, 10);
+          if (this.value !== digits) this.value = digits;
+          this.setCustomValidity('');
+        });
+      }
+
+      if (codForm) {
+        codForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var nameVal = nameInput ? nameInput.value.trim() : '';
+          var contactVal = contactInput ? contactInput.value.trim() : '';
+
+          if (!nameVal || !/^[A-Za-z\u0900-\u097F\s]+$/.test(nameVal)) {
+            if (nameInput) {
+              nameInput.setCustomValidity('कृपया केवल अक्षर (letters) में नाम लिखें।');
+              nameInput.reportValidity();
+            }
+            return;
+          }
+
+          if (!/^[6-9][0-9]{9}$/.test(contactVal)) {
+            if (contactInput) {
+              contactInput.setCustomValidity('कृपया 6, 7, 8 या 9 से शुरू होने वाला ठीक 10 अंकों का मोबाइल नंबर लिखें।');
+              contactInput.reportValidity();
+            }
+            return;
+          }
+
+          var orderId = 'MM-' + Math.floor(1000 + Math.random() * 9000);
+          try {
+            sessionStorage.setItem('mm_order_name', nameVal);
+            sessionStorage.setItem('mm_order_contact', contactVal);
+            sessionStorage.setItem('mm_order_id', orderId);
+          } catch (err) {}
+          if (codMsg) {
+            codMsg.textContent = '✓ ऑर्डर दर्ज हो रहा है...';
+            codMsg.hidden = false;
+          }
+          window.location.href = 'thank-you.html?name=' + encodeURIComponent(nameVal) +
+            '&contact=' + encodeURIComponent(contactVal) +
+            '&order=' + encodeURIComponent(orderId);
+        });
+      }
+    })();
+
+    /* Jump to Reviews */
+    (function () {
+      var r = document.querySelector("[data-rev-jump]");
+      if (!r) return;
+      function go() {
+        var t = document.getElementById("reviews");
+        if (!t) return;
+        var h = document.querySelector("header");
+        var off = (h ? h.offsetHeight : 0) + 12;
+        window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - off, behavior: "smooth" });
+      }
+      r.addEventListener("click", go);
+      r.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); }
+      });
+    })();
+
+    /* Ingredients Carousel */
+    (function () {
+      document.querySelectorAll('.t-ingc:not([data-init])').forEach(function (s) {
+        s.setAttribute('data-init', '1');
+        var tr = s.querySelector('[data-track]'),
+          dots = s.querySelector('[data-dots]'),
+          pv = s.querySelector('[data-prev]'),
+          nx = s.querySelector('[data-next]');
+        if (!tr) return;
+
+        function pages() {
+          if (!tr.clientWidth) return 1;
+          return Math.min(24, Math.max(1, Math.ceil((tr.scrollWidth - 4) / tr.clientWidth)));
+        }
+        function build() {
+          var n = pages();
+          dots.innerHTML = '';
+          for (var i = 0; i < n; i++) {
+            var d = document.createElement('i');
+            (function (idx) {
+              d.addEventListener('click', function () {
+                tr.scrollTo({ left: idx * tr.clientWidth, behavior: 'smooth' });
+              });
+            })(i);
+            dots.appendChild(d);
+          }
+          upd();
+        }
+        function upd() {
+          var n = dots.children.length,
+            p = Math.round(tr.scrollLeft / Math.max(1, tr.clientWidth));
+          if (tr.scrollLeft + tr.clientWidth >= tr.scrollWidth - 4) p = n - 1;
+          for (var i = 0; i < n; i++) dots.children[i].className = i === p ? 'on' : '';
+          pv.disabled = tr.scrollLeft < 4;
+          nx.disabled = tr.scrollLeft + tr.clientWidth >= tr.scrollWidth - 4;
+        }
+        pv.addEventListener('click', function () { tr.scrollBy({ left: -tr.clientWidth * 0.85, behavior: 'smooth' }); });
+        nx.addEventListener('click', function () { tr.scrollBy({ left: tr.clientWidth * 0.85, behavior: 'smooth' }); });
+        tr.addEventListener('scroll', function () { window.requestAnimationFrame(upd); }, { passive: true });
+        var rt;
+        window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(build, 150); }, { passive: true });
+        build();
+      });
+    })();
+
+    /* Sticky Bottom Bar */
+    (function () {
+      var bar = document.getElementById('t-stky');
+      var real = document.getElementById('gokwik-buy-now');
+      var ft = document.querySelector('footer');
+      if (!bar || !real) return;
+
+      var realOut = false, footIn = false;
+      function upd() {
+        var v = realOut && !footIn;
+        bar.classList.toggle('on', v);
+        bar.setAttribute('aria-hidden', v ? 'false' : 'true');
+      }
+
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (es) {
+          realOut = !es[es.length - 1].isIntersecting;
+          upd();
+        }, { threshold: 0 }).observe(real);
+
+        if (ft) {
+          new IntersectionObserver(function (es) {
+            footIn = es[es.length - 1].isIntersecting;
+            upd();
+          }, { threshold: 0 }).observe(ft);
+        }
+      }
+
+      bar.querySelector('[data-stky-btn]').addEventListener('click', function () {
+        real.click();
+      });
+    })();
+
+    /* Policy Modals */
+    (function () {
+      var modal = document.getElementById('t-policy-modal');
+      var titleEl = document.getElementById('t-pm-title');
+      var bodyEl = document.getElementById('t-pm-body');
+      if (!modal || !titleEl || !bodyEl) return;
+
+      var policies = {
+        '#privacy-policy': {
+          title: '🛡️ Privacy Policy',
+          html: '<p>Mirgi Mukti आपकी personal information की सुरक्षा को सर्वोच्च प्राथमिकता देता है। जब आप order करते हैं तो हम निम्नलिखित जानकारी एकत्र कर सकते हैं:</p>' +
+            '<ul>' +
+            '<li>नाम, मोबाइल नंबर और delivery address</li>' +
+            '<li>Payment details (encrypted और secure)</li>' +
+            '<li>Order history और purchase records</li>' +
+            '</ul>' +
+            '<div class="t-pm__callout">आपकी जानकारी किसी third-party को नहीं बेची जाती। इसका उपयोग केवल order processing, customer support और delivery जैसे आवश्यक उद्देश्यों के लिए किया जाता है।</div>' +
+            '<p>हम उचित security measures का उपयोग करके आपकी जानकारी को सुरक्षित रखने का प्रयास करते हैं।</p>'
+        },
+        '#terms-conditions': {
+          title: '📄 Terms & Conditions',
+          html: '<span class="t-pm__pill">Please read carefully</span>' +
+            '<p>Mirgi Mukti का उपयोग करके आप निम्नलिखित terms से सहमत होते हैं:</p>' +
+            '<ul>' +
+            '<li>Product results व्यक्ति-दर-व्यक्ति अलग हो सकते हैं।</li>' +
+            '<li>Product को medical treatment या medical advice का substitute नहीं माना जाना चाहिए।</li>' +
+            '<li>18 वर्ष से कम आयु के व्यक्ति guardian consent के बिना order न करें।</li>' +
+            '<li>Fake या fraudulent orders के विरुद्ध आवश्यक कार्रवाई की जा सकती है।</li>' +
+            '<li>Product images केवल representation के लिए हैं।</li>' +
+            '</ul>' +
+            '<div class="t-pm__callout">Mirgi Mukti को prices, offers और website terms में आवश्यकतानुसार बदलाव करने का अधिकार है।</div>'
+        },
+        '#shipping-policy': {
+          title: '🚚 Shipping Policy',
+          html: '<ul>' +
+            '<li>Metro cities: लगभग 3–5 business days</li>' +
+            '<li>Tier-2 / Tier-3 cities: लगभग 5–7 business days</li>' +
+            '<li>Remote / rural areas: लगभग 7–10 business days</li>' +
+            '</ul>' +
+            '<div class="t-pm__callout">Order dispatch होने के बाद उपलब्ध होने पर tracking information SMS/WhatsApp के माध्यम से साझा की जा सकती है।</div>' +
+            '<ul>' +
+            '<li>Delivery attempt courier partner की policy के अनुसार होगा।</li>' +
+            '<li>Incorrect या incomplete address के कारण delivery failure होने पर customer से संपर्क किया जा सकता है।</li>' +
+            '</ul>'
+        },
+        '#cancellation-policy': {
+          title: '🔄 Cancellation Policy',
+          html: '<span class="t-pm__pill">Easy Cancellation</span>' +
+            '<p>आप order dispatch होने से पहले cancellation request कर सकते हैं।</p>' +
+            '<ul>' +
+            '<li>Order dispatch होने के बाद cancellation उपलब्ध न हो सकती है।</li>' +
+            '<li>Damaged या wrong product मिलने पर customer support से निर्धारित समय के भीतर संपर्क करें।</li>' +
+            '<li>Used products return eligibility के अधीन होंगे।</li>' +
+            '<li>Refund applicable होने पर processing time payment provider और banking system पर निर्भर करेगा।</li>' +
+            '</ul>' +
+            '<div class="t-pm__callout">Return या replacement request के लिए order details और product की condition की जानकारी देना आवश्यक हो सकता है।</div>'
+        },
+        '#legal-disclaimer': {
+          title: '⚠️ Legal Disclaimer',
+          html: '<span class="t-pm__pill">Important Notice</span>' +
+            '<p>Product के संबंध में निम्नलिखित बातें ध्यान में रखें:</p>' +
+            '<ul>' +
+            '<li>Product किसी बीमारी का diagnosis, treatment, cure या prevention करने का दावा नहीं करता।</li>' +
+            '<li>Results individual to individual अलग हो सकते हैं।</li>' +
+            '<li>Product का उपयोग medical advice का substitute नहीं है।</li>' +
+            '<li>किसी existing medical condition में उपयोग करने से पहले qualified healthcare professional से सलाह लें।</li>' +
+            '<li>Pregnant या nursing women तथा chronic condition वाले व्यक्ति healthcare professional से consult करें।</li>' +
+            '</ul>' +
+            '<div class="t-pm__callout">Website पर दिए गए product descriptions, images और testimonials केवल informational/illustrative purposes के लिए हो सकते हैं।</div>' +
+            '<p>किसी भी medical concern के लिए qualified doctor या healthcare professional से उचित सलाह लें।</p>'
+        }
+      };
+
+      function openPolicy(hash) {
+        var data = policies[hash];
+        if (!data) return;
+        titleEl.textContent = data.title;
+        bodyEl.innerHTML = data.html;
+        bodyEl.scrollTop = 0;
+        modal.hidden = false;
+        document.documentElement.style.overflow = 'hidden';
+      }
+
+      function closePolicy() {
+        modal.hidden = true;
+        document.documentElement.style.overflow = '';
+      }
+
+      document.querySelectorAll('.t-footer a[href^="#"]').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          var href = link.getAttribute('href');
+          if (policies[href]) {
+            e.preventDefault();
+            openPolicy(href);
+          }
+        });
+      });
+
+      modal.querySelectorAll('[data-pm-close]').forEach(function (btn) {
+        btn.addEventListener('click', closePolicy);
+      });
+
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) closePolicy();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (!modal.hidden && e.key === 'Escape') closePolicy();
+      });
+    })();
+  </script>
+</body>
+
+</html>
