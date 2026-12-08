@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#0F0F0F">
+  <meta name="theme-color" content="#4E342E">
   <title>Mirgi Mukti - Natural Ayurvedic Supplement</title>
 
   <meta name="description"
@@ -27,18 +27,18 @@
 
   <style>
     :root {
-      --bg: #0F0F0F;
-      --bg-soft: #181818;
-      --surface: #F5F1EA;
-      --text: #F5F1EA;
-      --text-muted: rgba(245, 241, 234, 0.78);
-      --primary: #C8102E;
-      --primary-hover: #A50D25;
-      --highlight: #C8102E;
-      --highlight-soft: rgba(200, 16, 46, 0.14);
-      --border: rgba(245, 241, 234, 0.16);
-      --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.35);
-      --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+      --bg: #F7F2E8;
+      --bg-soft: #EDE5D5;
+      --surface: #FFFFFF;
+      --text: #2D1E1B;
+      --text-muted: #634E48;
+      --primary: #4E342E;
+      --primary-hover: #3B2621;
+      --highlight: #558B2F;
+      --highlight-soft: rgba(85, 139, 47, 0.14);
+      --border: rgba(78, 52, 46, 0.14);
+      --shadow-sm: 0 2px 10px rgba(78, 52, 46, 0.06);
+      --shadow-md: 0 8px 24px rgba(78, 52, 46, 0.10);
       --radius-sm: 10px;
       --radius-md: 16px;
       --radius-lg: 22px;
@@ -2188,6 +2188,19 @@
       color: #F5F1EA;
       border-bottom: 2px solid #C8102E;
     }
+
+    .t-expert-quote__title {
+      margin: 0 0 10px;
+      font-size: clamp(16px, 4.1vw, 25px);
+      line-height: 1.35;
+      font-weight: 800;
+      color: #4E342E;
+    }
+
+    .t-expert-quote__title span {
+      color: #4E342E;
+    }
+
     .t-ann span.t-ann__hl {
       color: #C8102E;
     }
@@ -2824,13 +2837,48 @@
     }
     @media (max-width: 520px) {
       .t-lim-offer {
-        grid-template-columns: 1fr;
-        gap: 10px;
-        padding: 14px 12px;
+        grid-template-columns: auto 1fr auto;
+        gap: 6px;
+        padding: 10px 10px;
+        border-radius: 12px;
       }
-      .t-lim-offer__left,
+      .t-lim-offer__watch {
+        width: 34px;
+        height: 38px;
+      }
+      .t-lim-offer__tags {
+        margin-left: -5px;
+        gap: 2px;
+      }
+      .t-lim-offer__tag1,
+      .t-lim-offer__tag2 {
+        font-size: 9px;
+        padding: 2px 7px;
+        border-radius: 4px;
+      }
+      .t-lim-offer__sub {
+        font-size: 8px;
+        gap: 4px;
+        margin: 0 0 2px;
+      }
+      .t-lim-offer__sub::before,
+      .t-lim-offer__sub::after {
+        width: 10px;
+      }
+      .t-lim-offer__big {
+        font-size: 19px;
+      }
+      .t-lim-offer__big sup {
+        font-size: 9px;
+      }
+      .t-lim-offer__bot {
+        font-size: 7.5px;
+        padding: 1.5px 7px;
+        margin-top: 3px;
+      }
       .t-lim-offer__art {
-        margin: 0 auto;
+        width: 66px;
+        height: 52px;
       }
     }
 
@@ -3207,21 +3255,40 @@
     }
     @media (max-width: 640px) {
       .t-vs {
-        grid-template-columns: 1fr;
-        gap: 20px;
-        padding: 22px 16px;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        gap: 10px;
+        padding: 18px 12px;
+        align-items: start;
       }
-      .t-vs__center {
-        flex-direction: row;
-        gap: 12px;
-        padding: 0;
+      .t-vs__col-head {
+        font-size: 14px;
+        margin-bottom: 10px;
+      }
+      .t-vs__col-head span {
+        font-size: 16px;
+      }
+      .t-vs__list {
+        gap: 9px;
+      }
+      .t-vs__list li {
+        gap: 6px;
+        font-size: 11.5px;
+        align-items: flex-start;
+      }
+      .t-vs__ico {
+        width: 18px;
+        height: 18px;
+        font-size: 10px;
+        margin-top: 1px;
+      }
+      .t-vs__badge {
+        width: 30px;
+        height: 30px;
+        font-size: 11.5px;
       }
       .t-vs__line {
-        width: auto;
-        height: 2px;
-        min-height: 0;
-        margin-top: 0;
-        flex: 1;
+        min-height: 160px;
+        margin-top: 6px;
       }
       .t-vs__warn {
         display: none;
@@ -3504,25 +3571,466 @@
     }
     @media (max-width: 640px) {
       .t-vs {
-        grid-template-columns: 1fr;
-        gap: 20px;
-        padding: 22px 16px;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        gap: 10px;
+        padding: 18px 12px;
+        align-items: start;
       }
-      .t-vs__center {
-        flex-direction: row;
-        gap: 12px;
-        padding: 0;
+      .t-vs__col-head {
+        font-size: 14px;
+        margin-bottom: 10px;
+      }
+      .t-vs__col-head span {
+        font-size: 16px;
+      }
+      .t-vs__list {
+        gap: 9px;
+      }
+      .t-vs__list li {
+        gap: 6px;
+        font-size: 11.5px;
+        align-items: flex-start;
+      }
+      .t-vs__ico {
+        width: 18px;
+        height: 18px;
+        font-size: 10px;
+        margin-top: 1px;
+      }
+      .t-vs__badge {
+        width: 30px;
+        height: 30px;
+        font-size: 11.5px;
       }
       .t-vs__line {
-        width: auto;
-        height: 2px;
-        min-height: 0;
-        margin-top: 0;
-        flex: 1;
+        min-height: 160px;
+        margin-top: 6px;
       }
       .t-vs__warn {
         display: none;
       }
+    }
+
+    /* Tighter Section Spacing (Desktop & Mobile) */
+    .t-pdp {
+      padding: 24px 20px 26px !important;
+    }
+    .t-about2,
+    .t-steps2,
+    .t-ingc,
+    .t-sec,
+    .t-jdgm,
+    .t-experts {
+      padding-top: 28px !important;
+      padding-bottom: 28px !important;
+    }
+    .t-about2__content {
+      padding: 28px 24px !important;
+    }
+    .t-steps2__head,
+    .t-experts__head {
+      margin-bottom: 18px !important;
+    }
+    .t-ingc__h,
+    .t-h2,
+    .t-jdgm__h {
+      margin-bottom: 18px !important;
+    }
+    @media (max-width: 768px) {
+      .t-pdp {
+        padding: 16px 14px 18px !important;
+      }
+      .t-about2,
+      .t-steps2,
+      .t-ingc,
+      .t-sec,
+      .t-jdgm,
+      .t-experts {
+        padding-top: 18px !important;
+        padding-bottom: 18px !important;
+      }
+      .t-about2__content {
+        padding: 20px 14px !important;
+      }
+    }
+
+    /* =====================================================================
+       Herbal Natural Theme Override:
+       Primary: #4E342E (Coffee Brown)
+       Accent:  #558B2F (Leaf Green)
+       Bg:      #F7F2E8 (Off-White)
+       ===================================================================== */
+    body,
+    .t-pdp,
+    .t-steps2,
+    .t-ingc,
+    .t-stats,
+    .t-compare,
+    #order-form,
+    .t-jdgm,
+    #faq,
+    .t-experts {
+      background-color: #F7F2E8 !important;
+      color: #2D1E1B !important;
+    }
+
+    /* Announcement Bar */
+    .t-ann {
+      background: #4E342E !important;
+      color: #F7F2E8 !important;
+      border-bottom: 2.5px solid #558B2F !important;
+    }
+    .t-ann span.t-ann__hl {
+      color: #A5D66A !important;
+    }
+
+    /* Headings & Text on Off-White Bg */
+    .t-pdp__title,
+    .t-h2,
+    .t-steps2__head h2,
+    .t-ingc__h,
+    .t-jdgm__h,
+    .t-faq .t-h2,
+    .t-experts__head h2,
+    .t-pdp__rate b,
+    .t-pdp__chips b {
+      color: #4E342E !important;
+    }
+    .t-pdp__rate span:last-child,
+    .t-steps2__head p {
+      color: #634E48 !important;
+    }
+    .t-pdp__blurb {
+      color: #4A3833 !important;
+    }
+    .t-pdp__stars,
+    .t-rev-score__stars,
+    .t-rev-card__stars {
+      color: #F59E0B !important;
+    }
+
+    /* Chips & Trust Pills */
+    .t-pdp__chips span,
+    .t-pdp__trust span {
+      background: #FFFFFF !important;
+      color: #4E342E !important;
+      border: 1px solid rgba(78, 52, 46, 0.16) !important;
+      box-shadow: 0 2px 8px rgba(78, 52, 46, 0.05);
+    }
+    .t-pdp__chips span svg,
+    .t-pdp__trust span svg {
+      color: #558B2F !important;
+    }
+
+    /* Hero Stage & Pager */
+    .t-pdp__stage,
+    .t-pdp__slide--contain img {
+      background: #FFFFFF !important;
+      border-color: rgba(78, 52, 46, 0.14) !important;
+    }
+    .t-pdp__pager-btn {
+      border-color: rgba(78, 52, 46, 0.25) !important;
+      color: #4E342E !important;
+      background: #FFFFFF !important;
+    }
+    .t-pdp__pager-btn:hover {
+      background: #558B2F !important;
+      border-color: #558B2F !important;
+      color: #FFFFFF !important;
+    }
+    .t-pdp__pager-count {
+      color: #4E342E !important;
+    }
+
+    /* Eyebrows & Pills (Leaf Green Accent) */
+    .t-eyebrow,
+    .t-ingc__eyebrow span,
+    .t-steps2__pill {
+      background: #558B2F !important;
+      color: #FFFFFF !important;
+      border-color: #558B2F !important;
+    }
+    .t-steps2__pill i {
+      background: #FFFFFF !important;
+    }
+    .t-steps2__line {
+      background: rgba(85, 139, 47, 0.28) !important;
+    }
+
+    /* Limited Offer Banner */
+    .t-lim-offer {
+      background: linear-gradient(135deg, #FFFFFF 0%, #F7F2E8 60%, #EDE5D5 100%) !important;
+      border: 1.5px solid rgba(85, 139, 47, 0.35) !important;
+      box-shadow: 0 6px 18px rgba(78, 52, 46, 0.1) !important;
+    }
+    .t-lim-offer__tag1 {
+      background: #558B2F !important;
+      color: #FFFFFF !important;
+      box-shadow: 0 3px 8px rgba(85, 139, 47, 0.28) !important;
+    }
+    .t-lim-offer__tag2 {
+      background: #4E342E !important;
+      color: #F7F2E8 !important;
+    }
+    .t-lim-offer__sub {
+      color: #634E48 !important;
+    }
+    .t-lim-offer__sub::before,
+    .t-lim-offer__sub::after {
+      background: #558B2F !important;
+    }
+    .t-lim-offer__big {
+      color: #558B2F !important;
+    }
+    .t-lim-offer__big sup,
+    .t-lim-offer__bot {
+      color: #4E342E !important;
+      border-color: rgba(78, 52, 46, 0.35) !important;
+    }
+
+    /* Primary CTA Buttons */
+    #gokwik-buy-now,
+    .t-order-submit,
+    .t-stky__btn {
+      background: #558B2F !important;
+      color: #FFFFFF !important;
+      box-shadow: 0 8px 20px rgba(85, 139, 47, 0.32) !important;
+    }
+    #gokwik-buy-now:hover,
+    .t-order-submit:hover,
+    .t-stky__btn:hover {
+      background: #437024 !important;
+    }
+
+    /* White Cards on #F7F2E8 Off-White Bg */
+    .t-pdp__pts,
+    .t-about2__card,
+    .t-steps2__card,
+    .t-ingc__card,
+    .t-stats__card,
+    .t-vs,
+    .t-order-card,
+    .t-rev-summary,
+    .t-rev-card,
+    .t-faq details {
+      background: #FFFFFF !important;
+      color: #2D1E1B !important;
+      border: 1px solid rgba(78, 52, 46, 0.14) !important;
+      box-shadow: 0 6px 20px rgba(78, 52, 46, 0.08) !important;
+    }
+
+    .t-pdp__pts li {
+      color: #2D1E1B !important;
+    }
+    .t-pdp__pts li::before {
+      background: #558B2F !important;
+      color: #FFFFFF !important;
+    }
+
+    /* Why Section (Coffee Brown Container) */
+    .t-about2__hero {
+      background: #4E342E !important;
+      border-color: rgba(78, 52, 46, 0.25) !important;
+    }
+    .t-about2__content {
+      background: linear-gradient(135deg, rgba(78, 52, 46, 0.96), rgba(59, 38, 33, 0.92)) !important;
+    }
+    .t-about2__head h2 {
+      color: #F7F2E8 !important;
+    }
+    .t-about2__card svg {
+      color: #558B2F !important;
+      stroke: #558B2F !important;
+    }
+    .t-about2__card h3,
+    .t-steps2__body h3,
+    .t-rev-card__name,
+    .t-rev-card__title,
+    .t-faq details summary {
+      color: #4E342E !important;
+    }
+    .t-about2__card p,
+    .t-steps2__body p,
+    .t-ingc__body p,
+    .t-stats__card p,
+    .t-rev-card__body,
+    .t-faq details p {
+      color: #5A4640 !important;
+    }
+
+    /* Ingredients & Stats */
+    .t-ingc__body h3,
+    .t-stats__card b,
+    .t-stats__card b svg {
+      color: #558B2F !important;
+    }
+    .t-ingc__dots i {
+      background: rgba(78, 52, 46, 0.22) !important;
+    }
+    .t-ingc__dots i.on {
+      background: #558B2F !important;
+    }
+    .t-ingc__btns button {
+      background: #FFFFFF !important;
+      color: #4E342E !important;
+      border-color: rgba(78, 52, 46, 0.2) !important;
+    }
+    .t-ingc__btns button:hover:not(:disabled) {
+      background: #558B2F !important;
+      color: #FFFFFF !important;
+      border-color: #558B2F !important;
+    }
+
+    /* Our Experts */
+    .t-experts {
+      border-top: 1px solid rgba(78, 52, 46, 0.12);
+      border-bottom: 1px solid rgba(78, 52, 46, 0.12);
+    }
+    .t-experts__bar {
+      background: linear-gradient(90deg, #4E342E 0%, #558B2F 100%) !important;
+    }
+    .t-experts__card {
+      border-color: rgba(78, 52, 46, 0.16) !important;
+      box-shadow: 0 10px 26px rgba(78, 52, 46, 0.14) !important;
+    }
+    .t-experts__overlay {
+      background: linear-gradient(to top, rgba(78, 52, 46, 0.95) 0%, rgba(85, 139, 47, 0.42) 55%, transparent 100%) !important;
+    }
+    .t-experts__info {
+      border-left-color: #8BC34A !important;
+    }
+    .t-experts__nav {
+      background: #FFFFFF !important;
+      color: #4E342E !important;
+    }
+    .t-experts__nav:hover {
+      background: #558B2F !important;
+      color: #FFFFFF !important;
+    }
+
+    /* Comparison Visual Card */
+    .t-vs__col-head {
+      color: #4E342E !important;
+    }
+    .t-vs__col-head span {
+      color: #558B2F !important;
+    }
+    .t-vs__ico--yes {
+      background: #558B2F !important;
+    }
+    .t-vs__ico--no {
+      background: #C62828 !important;
+    }
+    .t-vs__badge {
+      background: #4E342E !important;
+      color: #F7F2E8 !important;
+      box-shadow: 0 6px 16px rgba(78, 52, 46, 0.25) !important;
+    }
+    .t-vs__line {
+      background: rgba(78, 52, 46, 0.25) !important;
+    }
+
+    /* Order Form */
+    .t-order-card .t-h2,
+    .t-order-field label {
+      color: #4E342E !important;
+    }
+    .t-order-field input {
+      background: #F7F2E8 !important;
+      color: #2D1E1B !important;
+      border-color: rgba(78, 52, 46, 0.24) !important;
+    }
+    .t-order-field input:focus {
+      border-color: #558B2F !important;
+      box-shadow: 0 0 0 3px rgba(85, 139, 47, 0.16) !important;
+    }
+    .t-order-success {
+      color: #2D1E1B !important;
+      background: rgba(85, 139, 47, 0.12) !important;
+      border-left-color: #558B2F !important;
+    }
+
+    /* Reviews & FAQ */
+    .t-rev-score__num {
+      color: #4E342E !important;
+    }
+    .t-rev-score__count,
+    .t-rev-card__date,
+    .t-hist__row {
+      color: #634E48 !important;
+    }
+    .t-hist__bar {
+      background: rgba(78, 52, 46, 0.12) !important;
+    }
+    .t-hist__fill {
+      background: #558B2F !important;
+    }
+    .t-rev-card__avatar {
+      background: #558B2F !important;
+      border-color: #558B2F !important;
+    }
+    .t-rev-card__badge {
+      color: #558B2F !important;
+      background: rgba(85, 139, 47, 0.12) !important;
+    }
+    .t-rev-card__photo {
+      border-color: rgba(78, 52, 46, 0.16) !important;
+    }
+    .t-rev-card__photo:hover {
+      border-color: #558B2F !important;
+    }
+    .t-faq details summary::after {
+      color: #558B2F !important;
+    }
+
+    /* Footer & Sticky Bottom Bar */
+    .t-footer {
+      background: #4E342E !important;
+      color: #F7F2E8 !important;
+      border-top: 3px solid #558B2F !important;
+    }
+    .t-footer p {
+      color: rgba(247, 242, 232, 0.85) !important;
+    }
+    .t-footer a {
+      color: #F7F2E8 !important;
+    }
+    .t-footer a:hover {
+      color: #A5D66A !important;
+    }
+    .t-stky {
+      background: #4E342E !important;
+      border-top: 2.5px solid #558B2F !important;
+      color: #F7F2E8 !important;
+    }
+
+    /* Policy Modal */
+    .t-pm__box {
+      background: #F7F2E8 !important;
+      color: #2D1E1B !important;
+      border-color: rgba(85, 139, 47, 0.35) !important;
+    }
+    .t-pm__title {
+      color: #4E342E !important;
+    }
+    .t-pm__x,
+    .t-pm__pill {
+      background: rgba(85, 139, 47, 0.14) !important;
+      color: #558B2F !important;
+    }
+    .t-pm__x:hover,
+    .t-pm__close:hover {
+      background: #558B2F !important;
+      color: #FFFFFF !important;
+      border-color: #558B2F !important;
+    }
+    .t-pm__body li::before {
+      background: #558B2F !important;
+    }
+    .t-pm__callout {
+      background: rgba(85, 139, 47, 0.1) !important;
+      border-left-color: #558B2F !important;
+      color: #2D1E1B !important;
     }
   </style>
 </head>
@@ -3661,7 +4169,7 @@
                 <rect x="30" y="7" width="4" height="4" fill="#0F0F0F" />
                 <path d="M49 14l4-4 3 3-4 4" fill="#0F0F0F" />
                 <circle cx="32" cy="39" r="24" fill="#FFFFFF" stroke="#0F0F0F" stroke-width="4" />
-                <path d="M32 39 L32 18 A21 21 0 0 1 49 26 Z" fill="#C8102E" />
+                <path d="M32 39 L32 18 A21 21 0 0 1 49 26 Z" fill="#558B2F" />
                 <line x1="32" y1="39" x2="45" y2="29" stroke="#0F0F0F" stroke-width="2.5" stroke-linecap="round" />
                 <circle cx="32" cy="39" r="3" fill="#0F0F0F" />
                 <line x1="32" y1="18" x2="32" y2="21" stroke="#0F0F0F" stroke-width="1.8" />
@@ -3687,20 +4195,20 @@
                 <line x1="10" y1="69" x2="28" y2="69" stroke="#F5F1EA" stroke-width="1.5" opacity="0.55" />
               </g>
               <!-- Phone -->
-              <rect x="38" y="8" width="38" height="72" rx="6" fill="#0F0F0F" />
-              <rect x="41" y="12" width="32" height="64" rx="4" fill="#C8102E" />
+              <rect x="38" y="8" width="38" height="72" rx="6" fill="#4E342E" />
+              <rect x="41" y="12" width="32" height="64" rx="4" fill="#558B2F" />
               <text x="57" y="25" text-anchor="middle" fill="#F5F1EA" font-size="5.5" font-weight="700">Payment</text>
               <text x="57" y="32" text-anchor="middle" fill="#F5F1EA" font-size="5.5" font-weight="700">Successful</text>
               <circle cx="57" cy="46" r="8" fill="#F5F1EA" />
-              <polyline points="53,46 56,49 62,43" stroke="#C8102E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+              <polyline points="53,46 56,49 62,43" stroke="#558B2F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
               <rect x="47" y="59" width="20" height="7" rx="2" fill="#F5F1EA" />
-              <text x="57" y="64" text-anchor="middle" fill="#0F0F0F" font-size="4.3" font-weight="800">Thank You</text>
+              <text x="57" y="64" text-anchor="middle" fill="#4E342E" font-size="4.3" font-weight="800">Thank You</text>
               <!-- Mini Cart -->
-              <path d="M82 48h26l-3 18H85z" fill="none" stroke="#0F0F0F" stroke-width="2" stroke-linejoin="round" />
-              <rect x="86" y="50" width="14" height="12" rx="1.5" fill="#F5F1EA" stroke="#0F0F0F" stroke-width="1.2" />
-              <path d="M108 48l4-8h5" stroke="#C8102E" stroke-width="2.2" stroke-linecap="round" />
-              <circle cx="88" cy="72" r="3" fill="#0F0F0F" />
-              <circle cx="102" cy="72" r="3" fill="#0F0F0F" />
+              <path d="M82 48h26l-3 18H85z" fill="none" stroke="#4E342E" stroke-width="2" stroke-linejoin="round" />
+              <rect x="86" y="50" width="14" height="12" rx="1.5" fill="#F5F1EA" stroke="#4E342E" stroke-width="1.2" />
+              <path d="M108 48l4-8h5" stroke="#558B2F" stroke-width="2.2" stroke-linecap="round" />
+              <circle cx="88" cy="72" r="3" fill="#4E342E" />
+              <circle cx="102" cy="72" r="3" fill="#4E342E" />
             </svg>
           </div>
 
@@ -3792,7 +4300,8 @@
         <div class="t-steps2__list">
           <article class="t-steps2__card">
             <div class="t-steps2__media">
-              <img src="images/4.1.avif" alt="प्राकृतिक हर्बल पोषण" width="800" height="800" loading="lazy">
+              <img src="images/step-1.jpg" alt="प्राकृतिक हर्बल पोषण" width="800" height="800" loading="lazy"
+                style="object-fit: cover; object-position: top center;">
             </div>
             <div class="t-steps2__body">
               <div class="t-steps2__row"><span class="t-steps2__pill"><i></i>STEP 01</span><span
@@ -3817,8 +4326,8 @@
 
           <article class="t-steps2__card">
             <div class="t-steps2__media">
-              <img src="images/step3-brain.avif" alt="मस्तिष्क और याददाश्त सपोर्ट" width="800" height="800" loading="lazy"
-                style="object-fit: cover; object-position: top center; background: #FFFFFF;">
+              <img src="images/step-3.jpg" alt="मस्तिष्क और याददाश्त सपोर्ट" width="800" height="800" loading="lazy"
+                style="object-fit: cover; object-position: top center;">
             </div>
             <div class="t-steps2__body">
               <div class="t-steps2__row"><span class="t-steps2__pill"><i></i>STEP 03</span><span
@@ -3831,8 +4340,8 @@
 
           <article class="t-steps2__card">
             <div class="t-steps2__media">
-              <img src="images/Daily Balance & Confidence.avif" alt="दैनिक स्वास्थ्य और संतुलन" width="800" height="800"
-                loading="lazy">
+              <img src="images/step-4.jpg" alt="दैनिक स्वास्थ्य और संतुलन" width="800" height="800" loading="lazy"
+                style="object-fit: cover; object-position: top center;">
             </div>
             <div class="t-steps2__body">
               <div class="t-steps2__row"><span class="t-steps2__pill"><i></i>STEP 04</span><span
@@ -4025,80 +4534,11 @@
         </div>
       </div>
 
-      <div style="max-width: 920px; margin: 30px auto 0; text-align: center; background: #F5F1EA; color: #0F0F0F; padding: 24px 26px; border-radius: 18px; border: 1.5px solid rgba(200, 16, 46, 0.28); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);">
-        <h3 style="margin: 0 0 10px; font-size: clamp(20px, 2.8vw, 26px); font-weight: 800; color: #C8102E;">डॉक्टर Mirgi Mukti के बारे में क्या कहते हैं?</h3>
-        <p style="margin: 0; font-size: 15.5px; line-height: 1.75; color: #1F1D1A;">
+      <div style="max-width: 920px; margin: 22px auto 0; text-align: center; background: #F5F1EA; color: #0F0F0F; padding: 20px 18px; border-radius: 18px; border: 1.5px solid rgba(200, 16, 46, 0.28); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);">
+        <h3 class="t-expert-quote__title">डॉक्टर <span>Mirgi Mukti</span> के बारे में क्या कहते हैं?</h3>
+        <p style="margin: 0; font-size: 14.8px; line-height: 1.7; color: #1F1D1A;">
           Mirgi Mukti Capsule का नियमित सेवन दिमाग और तंत्रिका तंत्र को प्राकृतिक support देने में मदद करता है। इसमें मौजूद Brahmi, Shankhpushpi, Vacha, Jatamansi और Ashwagandha जैसी 5 पारंपरिक जड़ी-बूटियां नसों को शांत रखने, तनाव कम करने और मानसिक संतुलन बनाए रखने में सहायक हैं। सही दिनचर्या और नियमित सेवन के साथ बेहतर परिणाम पाने में मदद मिल सकती है।
         </p>
-      </div>
-    </section>
-
-    <!-- Our Experts Section -->
-    <section class="t-experts" id="experts">
-      <div class="t-experts__head">
-        <h2>Our Experts</h2>
-        <div class="t-experts__bar" aria-hidden="true"></div>
-      </div>
-
-      <div class="t-experts__stage">
-        <button type="button" class="t-experts__nav t-experts__nav--prev" data-exp-prev aria-label="पिछला डॉक्टर">&#8249;</button>
-        <button type="button" class="t-experts__nav t-experts__nav--next" data-exp-next aria-label="अगला डॉक्टर">&#8250;</button>
-
-        <div class="t-experts__track" data-exp-track>
-          <article class="t-experts__card">
-            <img src="images/doctor.avif" alt="Dr. Suhail Siddiqui" loading="lazy">
-            <div class="t-experts__overlay">
-              <div class="t-experts__info">
-                <h3>Dr. Suhail Siddiqui</h3>
-                <span>BAMS</span>
-              </div>
-              <div class="t-experts__cert">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
-                  stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="8" r="6" />
-                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
-                </svg>
-                Certified
-              </div>
-            </div>
-          </article>
-
-          <article class="t-experts__card">
-            <img src="images/rithambaradoctor-.avif" alt="Dr. Rithambara" loading="lazy">
-            <div class="t-experts__overlay">
-              <div class="t-experts__info">
-                <h3>Dr. Rithambara</h3>
-                <span>BAMS</span>
-              </div>
-              <div class="t-experts__cert">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
-                  stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="8" r="6" />
-                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
-                </svg>
-                Certified
-              </div>
-            </div>
-          </article>
-
-          <article class="t-experts__card">
-            <img src="images/abhilasha-doctor-.avif" alt="Dr. Abhilasha" loading="lazy">
-            <div class="t-experts__overlay">
-              <div class="t-experts__info">
-                <h3>Dr. Abhilasha</h3>
-                <span>BAMS</span>
-              </div>
-              <div class="t-experts__cert">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
-                  stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="8" r="6" />
-                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
-                </svg>
-                Certified
-              </div>
-            </div>
-          </article>
-        </div>
       </div>
     </section>
 
@@ -4385,7 +4825,7 @@
         <a href="#legal-disclaimer" style="text-decoration: underline; text-underline-offset: 3px;">Legal Disclaimer</a>
       </div>
       <p style="margin: 0; font-size: 13.5px; line-height: 1.7; text-align: left; color: rgba(245, 241, 234, 0.78);">
-        <strong style="color: #C8102E;">Disclaimer</strong> – Mirgi Mukti Capsule is an Ayurvedic supplement. Results may vary from person to person. This product is not intended to diagnose, treat, cure, or prevent any disease. Please consult your doctor before use if you have any medical condition.
+        <strong style="color: #A5D66A;">Disclaimer</strong> – Mirgi Mukti Capsule is an Ayurvedic supplement. Results may vary from person to person. This product is not intended to diagnose, treat, cure, or prevent any disease. Please consult your doctor before use if you have any medical condition.
       </p>
     </div>
   </footer>
@@ -4395,7 +4835,7 @@
     <div class="t-stky__in" style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
       <div class="t-stky__p" style="display: flex; align-items: center; gap: 18px; flex-wrap: wrap;">
         <span style="display: inline-flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 700; color: #F5F1EA;">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A5D66A" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="2" y="6" width="20" height="12" rx="2" />
             <circle cx="12" cy="12" r="2" />
@@ -4404,7 +4844,7 @@
           COD Available
         </span>
         <span style="display: inline-flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 700; color: #F5F1EA;">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2"
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A5D66A" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M10 17h4V5H2v12h3" />
             <path d="M20 17h2v-3.34a4 4 0 0 0-1.17-2.83L19 9h-5" />
