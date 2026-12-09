@@ -1,8 +1,28 @@
-<!doctype html>
+﻿<!doctype html>
 <html class="js" lang="hi">
 
 <head>
   <meta charset="utf-8">
+  <!-- Meta Pixel Code -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src='https://connect.facebook.net/en_US/fbevents.js';
+      s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script');
+
+      fbq('init', '1331399811941142');
+      fbq('track', 'PageView');
+    </script>
+    <noscript>
+      <img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=1331399811941142&ev=PageView&noscript=1"
+        alt="" />
+    </noscript>
+    <!-- End Meta Pixel Code -->
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#2D1E1B">
@@ -1170,7 +1190,7 @@
       display: none;
     }
 
-    .t-ingc ~ .t-seizure {
+    .t-ingc~.t-seizure {
       display: none;
     }
 
@@ -1224,7 +1244,10 @@
     }
 
     @media (max-width: 600px) {
-      .t-seizure { padding: 40px 16px 48px; }
+      .t-seizure {
+        padding: 40px 16px 48px;
+      }
+
       .t-seizure__item,
       .t-seizure__item:nth-child(even) {
         min-height: 145px;
@@ -1232,12 +1255,16 @@
         padding: 12px 16px;
         border-radius: 72px;
       }
+
       .t-seizure__item img {
         width: 120px;
         height: 120px;
         flex-basis: 120px;
       }
-      .t-seizure__item p { font-size: 16px; }
+
+      .t-seizure__item p {
+        font-size: 16px;
+      }
     }
 
     .t-stats {
@@ -4414,16 +4441,19 @@
       padding: 18px 16px 14px !important;
       gap: 6px;
     }
+
     .t-stats__card b {
       justify-content: center;
       margin-bottom: 0 !important;
     }
+
     .t-stats__card p {
       margin: 0 0 8px !important;
       font-size: 16px !important;
       line-height: 1.5;
       font-weight: 500;
     }
+
     .t-stats__art {
       width: 100%;
       flex: 1 1 auto;
@@ -4435,6 +4465,7 @@
       border-radius: 12px;
       overflow: hidden;
     }
+
     .t-stats__art img {
       width: 100%;
       height: 100%;
@@ -4450,16 +4481,20 @@
         gap: 18px !important;
         padding: 28px 26px !important;
       }
-      .t-vs > div:nth-child(2),
-      .t-vs > div:nth-child(4) {
+
+      .t-vs>div:nth-child(2),
+      .t-vs>div:nth-child(4) {
         justify-self: center;
       }
+
       .t-vs__media img {
         max-width: 230px !important;
       }
+
       .t-vs__others-art {
         width: 220px !important;
       }
+
       .t-vs__warn {
         width: 56px;
         height: 56px;
@@ -4475,6 +4510,7 @@
       gap: 24px;
       align-items: stretch;
     }
+
     .t-order-promo,
     .t-order-grid .t-order-card {
       background: #FFFFFF !important;
@@ -4486,6 +4522,7 @@
       max-width: none !important;
       width: 100%;
     }
+
     .t-order-promo {
       display: flex;
       flex-direction: column;
@@ -4494,6 +4531,7 @@
       justify-content: space-between;
       gap: 14px;
     }
+
     .t-order-promo__h {
       margin: 0;
       font-size: clamp(22px, 2.8vw, 28px);
@@ -4501,10 +4539,12 @@
       line-height: 1.3;
       color: #4E342E;
     }
+
     .t-order-promo__h span {
       display: block;
       color: #558B2F;
     }
+
     .t-order-promo__bar {
       width: 56px;
       height: 3px;
@@ -4512,11 +4552,13 @@
       background: #558B2F;
       margin: 0 auto;
     }
+
     .t-order-promo__sub {
       margin: 0;
       font-size: 14.5px;
       color: #5A4640;
     }
+
     .t-order-promo__callout {
       width: 100%;
       background: rgba(85, 139, 47, 0.08);
@@ -4528,9 +4570,11 @@
       color: #2D1E1B;
       line-height: 1.55;
     }
+
     .t-order-promo__callout strong {
       color: #558B2F;
     }
+
     .t-order-promo__box {
       width: 100%;
       background: rgba(247, 242, 232, 0.7);
@@ -4541,6 +4585,7 @@
       justify-content: center;
       align-items: center;
     }
+
     .t-order-promo__box img {
       width: 180px;
       height: 180px;
@@ -4549,15 +4594,18 @@
       border: 1.5px solid rgba(85, 139, 47, 0.35);
       box-shadow: 0 8px 22px rgba(78, 52, 46, 0.16);
     }
+
     .t-order-grid .t-order-card {
       display: flex;
       flex-direction: column;
       justify-content: center;
     }
+
     .t-order-grid .t-order-card__head {
       text-align: center;
       margin-bottom: 20px;
     }
+
     .t-order-grid .t-order-card__head .t-eyebrow {
       display: block;
       width: 100%;
@@ -4565,6 +4613,7 @@
       font-size: 13px;
       margin-bottom: 12px;
     }
+
     .t-order-grid .t-order-card__head .t-h2 {
       display: inline-block;
       background: #4E342E !important;
@@ -4575,11 +4624,13 @@
       margin: 0 !important;
       box-shadow: 0 8px 20px rgba(78, 52, 46, 0.28);
     }
+
     @media (max-width: 820px) {
       .t-order-grid {
         grid-template-columns: 1fr;
         gap: 18px;
       }
+
       .t-order-promo,
       .t-order-grid .t-order-card {
         padding: 22px 18px !important;
@@ -4594,16 +4645,19 @@
       max-width: 900px;
       margin: 0 auto;
     }
+
     .t-about2__card {
       position: relative !important;
       padding: 18px 22px !important;
       border-radius: 16px !important;
       overflow: hidden;
     }
+
     .t-about2__card svg {
       width: 28px !important;
       height: 28px !important;
     }
+
     .t-about2__num {
       position: absolute;
       top: 8px;
@@ -4615,32 +4669,39 @@
       pointer-events: none;
       user-select: none;
     }
+
     .t-about2__card h3 {
       margin: 10px 0 6px !important;
       font-size: 26px !important;
       font-weight: 800 !important;
       line-height: 1.25 !important;
     }
+
     .t-about2__card p {
       margin: 0 !important;
       font-size: 19px !important;
       font-weight: 500 !important;
       line-height: 1.5 !important;
     }
+
     @media (max-width: 640px) {
       .t-about2__cards {
         grid-template-columns: 1fr !important;
         gap: 12px !important;
       }
+
       .t-about2__card {
         padding: 16px 16px !important;
       }
+
       .t-about2__card h3 {
         font-size: 22px !important;
       }
+
       .t-about2__card p {
         font-size: 16.5px !important;
       }
+
       .t-about2__num {
         font-size: 36px;
         right: 12px;
@@ -4891,10 +4952,18 @@
       <div class="t-wrap">
         <h2 class="t-seizure__title">क्या आपको ये समस्याएँ हैं?</h2>
         <div class="t-seizure__list">
-          <article class="t-seizure__item"><img src="images/3.1.avif" alt="दौरे के दौरान शरीर अकड़ना" loading="lazy"><p>दौरे के दौरान शरीर अकड़ जाता है या हाथ-पैरों में झटके आते हैं?</p></article>
-          <article class="t-seizure__item"><img src="images/3.2.avif" alt="दौरे में गिरने से चोट" loading="lazy"><p>क्या किसी दौरे में अचानक गिरने से शरीर पर चोट लगी है?</p></article>
-          <article class="t-seizure__item"><img src="images/3.3.avif" alt="दौरे के दौरान नज़र टिकना" loading="lazy"><p>नज़र एक जगह टिक जाती है और बुलाने पर जवाब नहीं देते?</p></article>
-          <article class="t-seizure__item"><img src="images/3.4.avif" alt="दौरे के बाद याद न रहना" loading="lazy"><p>दौरे के बाद याद नहीं रहता कि उस दौरान क्या हुआ था?</p></article>
+          <article class="t-seizure__item"><img src="images/3.1.avif" alt="दौरे के दौरान शरीर अकड़ना" loading="lazy">
+            <p>दौरे के दौरान शरीर अकड़ जाता है या हाथ-पैरों में झटके आते हैं?</p>
+          </article>
+          <article class="t-seizure__item"><img src="images/3.2.avif" alt="दौरे में गिरने से चोट" loading="lazy">
+            <p>क्या किसी दौरे में अचानक गिरने से शरीर पर चोट लगी है?</p>
+          </article>
+          <article class="t-seizure__item"><img src="images/3.3.avif" alt="दौरे के दौरान नज़र टिकना" loading="lazy">
+            <p>नज़र एक जगह टिक जाती है और बुलाने पर जवाब नहीं देते?</p>
+          </article>
+          <article class="t-seizure__item"><img src="images/3.4.avif" alt="दौरे के बाद याद न रहना" loading="lazy">
+            <p>दौरे के बाद याद नहीं रहता कि उस दौरान क्या हुआ था?</p>
+          </article>
         </div>
       </div>
     </section>
@@ -4923,8 +4992,8 @@
 
           <article class="t-steps2__card">
             <div class="t-steps2__media">
-              <img src="images/step-2.avif" alt="मानसिक शांति और तनाव में राहत" width="800" height="800"
-                loading="lazy" style="object-fit: cover; object-position: top center;">
+              <img src="images/step-2.avif" alt="मानसिक शांति और तनाव में राहत" width="800" height="800" loading="lazy"
+                style="object-fit: cover; object-position: top center;">
             </div>
             <div class="t-steps2__body">
               <div class="t-steps2__row"><span class="t-steps2__pill"><i></i>STEP 02</span><span
@@ -5024,19 +5093,19 @@
         <h2 class="t-seizure__title">क्या आपको ये समस्याएँ हैं?</h2>
         <div class="t-seizure__list">
           <article class="t-seizure__item">
-              <img src="images/7.1.avif" alt="दौरे के दौरान शरीर अकड़ना" loading="lazy">
+            <img src="images/7.1.avif" alt="दौरे के दौरान शरीर अकड़ना" loading="lazy">
             <p>दौरे के दौरान शरीर अकड़ जाता है या हाथ-पैरों में झटके आते हैं?</p>
           </article>
           <article class="t-seizure__item">
-              <img src="images/7.2.avif" alt="दौरे में गिरने से चोट" loading="lazy">
+            <img src="images/7.2.avif" alt="दौरे में गिरने से चोट" loading="lazy">
             <p>किसी दौरे में अचानक गिरने से चोट लगी है?</p>
           </article>
           <article class="t-seizure__item">
-              <img src="images/7.3.avif" alt="दौरे के दौरान नज़र टिकना" loading="lazy">
+            <img src="images/7.3.avif" alt="दौरे के दौरान नज़र टिकना" loading="lazy">
             <p>कुछ पल के लिए नज़र एक जगह टिक जाती है और बुलाने पर जवाब नहीं दे पाते?</p>
           </article>
           <article class="t-seizure__item">
-              <img src="images/7.4.avif" alt="दौरे के बाद याद न रहना" loading="lazy">
+            <img src="images/7.4.avif" alt="दौरे के बाद याद न रहना" loading="lazy">
             <p>दौरे के बाद याद नहीं रहता कि उस दौरान क्या हुआ था?</p>
           </article>
         </div>
@@ -5176,7 +5245,9 @@
 
       <div
         style="max-width: 960px; margin: 22px auto 0; text-align: center; background: linear-gradient(135deg, #4E342E 0%, #3B2621 100%); color: #F7F2E8; padding: 24px 22px; border-radius: 18px; border: 2px solid #558B2F; box-shadow: 0 12px 30px rgba(78, 52, 46, 0.22);">
-        <h3 style="margin: 0 0 10px; font-size: clamp(16.5px, 4.1vw, 25px); line-height: 1.35; font-weight: 800; color: #F7F2E8;">डॉक्टर <span style="color: #A5D66A;">Mirgi Mukti</span> के बारे में क्या कहते हैं?</h3>
+        <h3
+          style="margin: 0 0 10px; font-size: clamp(16.5px, 4.1vw, 25px); line-height: 1.35; font-weight: 800; color: #F7F2E8;">
+          डॉक्टर <span style="color: #A5D66A;">Mirgi Mukti</span> के बारे में क्या कहते हैं?</h3>
         <p style="margin: 0; font-size: 15px; line-height: 1.72; color: rgba(247, 242, 232, 0.9);">
           Mirgi Mukti Capsule का नियमित सेवन दिमाग और तंत्रिका तंत्र को प्राकृतिक support देने में मदद करता है। इसमें
           मौजूद Brahmi, Shankhpushpi, Vacha, Jatamansi और Ashwagandha जैसी 5 पारंपरिक जड़ी-बूटियां नसों को शांत रखने,
@@ -5274,13 +5345,15 @@
               <div class="t-order-field">
                 <label for="order-name">पूरा नाम (Name)</label>
                 <input type="text" id="order-name" name="name" placeholder="अपना नाम लिखें" required autocomplete="off"
-                  pattern="[\p{L}\p{M}.]{2,}(?: [\p{L}\p{M}.]{2,})+" title="कृपया पूरा नाम लिखें (हर शब्द में कम से कम 2 अक्षर)">
+                  pattern="[\p{L}\p{M}.]{2,}(?: [\p{L}\p{M}.]{2,})+"
+                  title="कृपया पूरा नाम लिखें (हर शब्द में कम से कम 2 अक्षर)">
               </div>
               <div class="t-order-field">
                 <label for="order-contact">मोबाइल नंबर (Contact)</label>
                 <input type="tel" id="order-contact" name="contact" placeholder="10 अंकों का मोबाइल नंबर लिखें"
                   inputmode="numeric" maxlength="10" pattern="^[6-9][0-9]{9}$"
-                  title="कृपया 6, 7, 8 या 9 से शुरू होने वाला 10 अंकों का मोबाइल नंबर लिखें" required autocomplete="off">
+                  title="कृपया 6, 7, 8 या 9 से शुरू होने वाला 10 अंकों का मोबाइल नंबर लिखें" required
+                  autocomplete="off">
               </div>
               <button type="submit" class="t-order-submit">
                 <span>Order Now</span>
@@ -5662,7 +5735,7 @@
       var codMsg = document.getElementById('order-form-msg');
       var nameInput = document.getElementById('order-name');
       var contactInput = document.getElementById('order-contact');
-      var ordersEndpoint = 'https://script.google.com/macros/s/AKfycbwKsinchr9idlJLTElP5J42qgBdRRJlnPpWammPhbYX0pP--NZVrjwxK6iOhastvU0H/exec';
+      var ordersEndpoint = 'https://script.google.com/macros/s/AKfycbwzI0hBRIy4OKLg1Fjdh9d4HM8zQtiKDGCNQ2Cwba4ST22xKXVgbRqb2b-BfunHr8LY/exec';
 
       if (nameInput) {
         nameInput.addEventListener('input', function () {
