@@ -4910,7 +4910,7 @@
         <div class="t-steps2__list">
           <article class="t-steps2__card">
             <div class="t-steps2__media">
-              <img src="images/4.1.jpg" alt="प्राकृतिक हर्बल पोषण" width="800" height="800" loading="lazy"
+              <img src="images/4.1.avif" alt="प्राकृतिक हर्बल पोषण" width="800" height="800" loading="lazy"
                 style="object-fit: cover; object-position: top center;">
             </div>
             <div class="t-steps2__body">
@@ -4923,7 +4923,8 @@
 
           <article class="t-steps2__card">
             <div class="t-steps2__media">
-              <img src="images/step-3.jpeg" alt="मानसिक शांति और तनाव में राहत" width="800" height="800" loading="lazy">
+              <img src="images/step-2.avif" alt="मानसिक शांति और तनाव में राहत" width="800" height="800"
+                loading="lazy" style="object-fit: cover; object-position: top center;">
             </div>
             <div class="t-steps2__body">
               <div class="t-steps2__row"><span class="t-steps2__pill"><i></i>STEP 02</span><span
@@ -4935,7 +4936,7 @@
 
           <article class="t-steps2__card">
             <div class="t-steps2__media">
-              <img src="images/step-3.jpg" alt="मस्तिष्क और याददाश्त सपोर्ट" width="800" height="800" loading="lazy"
+              <img src="images/step-3.avif" alt="मस्तिष्क और याददाश्त सपोर्ट" width="800" height="800" loading="lazy"
                 style="object-fit: cover; object-position: top center;">
             </div>
             <div class="t-steps2__body">
@@ -4949,7 +4950,7 @@
 
           <article class="t-steps2__card">
             <div class="t-steps2__media">
-              <img src="images/step-4.jpg" alt="दैनिक स्वास्थ्य और संतुलन" width="800" height="800" loading="lazy"
+              <img src="images/step-4.avif" alt="दैनिक स्वास्थ्य और संतुलन" width="800" height="800" loading="lazy"
                 style="object-fit: cover; object-position: top center;">
             </div>
             <div class="t-steps2__body">
@@ -5273,7 +5274,7 @@
               <div class="t-order-field">
                 <label for="order-name">पूरा नाम (Name)</label>
                 <input type="text" id="order-name" name="name" placeholder="अपना नाम लिखें" required autocomplete="off"
-                  pattern="^[A-Za-z\u0900-\u097F\s]+$" title="कृपया केवल अक्षर (letters) ही लिखें">
+                  pattern="[\p{L}\p{M}.]{2,}(?: [\p{L}\p{M}.]{2,})+" title="कृपया पूरा नाम लिखें (हर शब्द में कम से कम 2 अक्षर)">
               </div>
               <div class="t-order-field">
                 <label for="order-contact">मोबाइल नंबर (Contact)</label>
@@ -5363,7 +5364,7 @@
               उनकी घबराहट और चक्कर आने की समस्या में काफी आराम मिला है। अब वे पहले से ज़्यादा शांत और आत्मविश्वास के
               साथ रहते हैं।</p>
             <div class="t-rev-card__photo">
-              <img src="images/rev-1.jpg" alt="Mirgi Mukti ग्राहक समीक्षा फोटो 1" loading="lazy">
+              <img src="images/r1.avif" alt="Mirgi Mukti ग्राहक समीक्षा फोटो 1" loading="lazy">
             </div>
             <div class="t-rev-card__date">14 नवंबर 2026</div>
           </article>
@@ -5661,11 +5662,11 @@
       var codMsg = document.getElementById('order-form-msg');
       var nameInput = document.getElementById('order-name');
       var contactInput = document.getElementById('order-contact');
+      var ordersEndpoint = 'https://script.google.com/macros/s/AKfycbwKsinchr9idlJLTElP5J42qgBdRRJlnPpWammPhbYX0pP--NZVrjwxK6iOhastvU0H/exec';
 
       if (nameInput) {
         nameInput.addEventListener('input', function () {
-          // Allow only English/Hindi letters and spaces
-          var cleaned = this.value.replace(/[^A-Za-z\u0900-\u097F\s]/g, '').replace(/\s{2,}/g, ' ');
+          var cleaned = this.value.replace(/[^\p{L}\p{M}.\s]/gu, '').replace(/\s{2,}/g, ' ');
           if (this.value !== cleaned) this.value = cleaned;
           this.setCustomValidity('');
         });
@@ -5690,9 +5691,9 @@
           var nameVal = nameInput ? nameInput.value.trim() : '';
           var contactVal = contactInput ? contactInput.value.trim() : '';
 
-          if (!nameVal || !/^[A-Za-z\u0900-\u097F\s]+$/.test(nameVal)) {
+          if (!/^[\p{L}\p{M}.]{2,}(?: [\p{L}\p{M}.]{2,})+$/u.test(nameVal)) {
             if (nameInput) {
-              nameInput.setCustomValidity('कृपया केवल अक्षर (letters) में नाम लिखें।');
+              nameInput.setCustomValidity('कृपया पूरा नाम लिखें (हर शब्द में कम से कम 2 अक्षर)।');
               nameInput.reportValidity();
             }
             return;
@@ -5716,9 +5717,23 @@
             codMsg.textContent = '✓ ऑर्डर दर्ज हो रहा है...';
             codMsg.hidden = false;
           }
-          window.location.href = 'thank-you.html?name=' + encodeURIComponent(nameVal) +
-            '&contact=' + encodeURIComponent(contactVal) +
-            '&order=' + encodeURIComponent(orderId);
+          var submitButton = codForm.querySelector('button[type="submit"]');
+          if (submitButton) submitButton.disabled = true;
+
+          fetch(ordersEndpoint, {
+            method: 'POST',
+            mode: 'no-cors',
+            body: new URLSearchParams({ name: nameVal, phone: contactVal })
+          }).then(function () {
+            window.location.href = 'thank-you.html?name=' + encodeURIComponent(nameVal) +
+              '&contact=' + encodeURIComponent(contactVal) +
+              '&order=' + encodeURIComponent(orderId);
+          }).catch(function () {
+            if (codMsg) {
+              codMsg.textContent = 'ऑर्डर भेजा नहीं जा सका। कृपया फिर से प्रयास करें।';
+            }
+            if (submitButton) submitButton.disabled = false;
+          });
         });
       }
     })();
